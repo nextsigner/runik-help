@@ -5,6 +5,8 @@
 // todo, el más nuevo primero) y, si cambia cómo se usa, en la sección que corresponda.
 
 var novedades = [
+    { fecha: "2026-12-13", titulo: "Enlaces con datos para la app",
+      texto: "Un enlace puede llevar datos para la aplicación, por ejemplo https://github.com/nextsigner/juegos?param=git&juego=truco&servidor=192.168.1.12:8765. Runik abre Juegos, entra al truco y se conecta solo a la mesa de ese servidor." },
     { fecha: "2026-12-13", titulo: "Ayuda de Runik",
       texto: "Nuevo ítem del menú: ¿Cómo usar Runik? Descarga y abre esta ayuda, con modo básico, modo avanzado y novedades. Si el modo para no videntes está activado, la ayuda se usa con gestos y voz." },
     { fecha: "2026-12-13", titulo: "Elegir pantalla",
@@ -63,7 +65,8 @@ var basico = [
       p: ["Runik entiende enlaces como runik://git=https://github.com/nextsigner/movete.",
           "También entiende direcciones con ?param= al final: param=git actualiza y abre la aplicación, param=folder abre una carpeta del teléfono y param=window la abre en otra ventana.",
           "WhatsApp no deja tocar esos enlaces. Para usarlos, mantené apretado el mensaje, tocá Compartir y elegí Abrir en Runik.",
-          "Runik se abre, actualiza la aplicación y la hace correr. Funciona aunque Runik esté cerrado."] },
+          "Runik se abre, actualiza la aplicación y la hace correr. Funciona aunque Runik esté cerrado.",
+          "El enlace puede llevar datos para la aplicación. Por ejemplo, con juego=truco y servidor=192.168.1.12:8765, Juegos abre el truco y entra sola a la mesa de ese servidor. También se puede agregar mesa=nombre."] },
     { id: "fallos", titulo: "Si falla una actualización",
       p: ["Si no hay internet o la descarga falla, aparece un cartel rojo: Falló la actualización.",
           "Si ya tenías una versión anterior de esa aplicación, Runik pregunta si querés abrirla. Elegí Abrir versión anterior, o No, volver."] },
@@ -98,8 +101,9 @@ var avanzado = [
           "Los pedidos se separan con una barra vertical. git=url actualiza y abre una app. folder=carpeta abre una app ya descargada. dev activa el modo desarrollador. window abre en otra ventana.",
           "Los pedidos los procesa la función procParams de Main.qml. Para agregar otros modos, se agregan ahí.",
           "Los enlaces runik:// y las urls con ?param= los recibe RunikEnlace.java y Main.qml los toma con unikObj.tomarEnlace() y convertirEnlace().",
+          "Los demás datos con forma clave=valor, del enlace o del pedido, se le entregan a la app que se abre: los lee con unik.getProperty(\"parametros\"), un objeto, o vacío si se abrió sin datos. Con window viajan a la otra ventana.",
           "restart, restartApp y restartApp(texto) siguen existiendo y ahora llaman a reiniciar."],
-      codigo: "unik.reiniciar(\"git=https://github.com/nextsigner/movete\")\nunik.reiniciar(\"folder=/sdcard/Documents/runik/movete-main|dev\")\nunik.reiniciar(\"\")   // reinicio normal" },
+      codigo: "// Enlace: https://github.com/nextsigner/juegos?param=git&juego=truco&servidor=192.168.1.12:8765\nlet p = unik.getProperty(\"parametros\")   // {juego: \"truco\", servidor: \"192.168.1.12:8765\"}\n\nunik.reiniciar(\"git=https://github.com/nextsigner/movete\")\nunik.reiniciar(\"folder=/sdcard/Documents/runik/movete-main|dev\")\nunik.reiniciar(\"\")   // reinicio normal" },
     { id: "sqlite", titulo: "Bases de datos SQLite",
       p: ["unik trae funciones para usar bases de datos SQLite.",
           "sqliteInit(ruta) abre o crea la base. sqlQuery(consulta) ejecuta una orden y devuelve verdadero si salió bien.",
