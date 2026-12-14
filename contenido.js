@@ -5,6 +5,8 @@
 // todo, el más nuevo primero) y, si cambia cómo se usa, en la sección que corresponda.
 
 var novedades = [
+    { fecha: "2026-12-14", titulo: "TalkBack ya no dice Exploración",
+      texto: "Con TalkBack prendido, en las apps con modo exploración (Hegel, Juegos, Paula Fitness y esta ayuda) Runik ya no dice la palabra Exploración cada vez que se apoya el dedo: solo se escucha lo que dice la app." },
     { fecha: "2026-12-13", titulo: "Enlaces con datos para la app",
       texto: "Un enlace puede llevar datos para la aplicación, por ejemplo https://github.com/nextsigner/juegos?param=git&juego=truco&servidor=192.168.1.12:8765. Runik abre Juegos, entra al truco y se conecta solo a la mesa de ese servidor." },
     { fecha: "2026-12-13", titulo: "Ayuda de Runik",
@@ -119,7 +121,7 @@ var avanzado = [
     { id: "accesibilidad-av", titulo: "Objeto accesibilidad",
       p: ["accesibilidad.talkback es verdadero si TalkBack está prendido.",
           "accesibilidad.anunciar(texto) lo lee TalkBack. accesibilidad.decir(texto) lo dice en voz alta aunque TalkBack esté apagado. accesibilidad.callar() corta la voz.",
-          "accesibilidad.exploracionPropia = true: con TalkBack, Runik le pasa el dedo a la aplicación con las señales explorado(x, y, fase), dobleToque() y ajustado(dirección). Así funciona el modo exploración de Hegel, Juegos y esta ayuda.",
+          "accesibilidad.exploracionPropia = true: con TalkBack, Runik le pasa el dedo a la aplicación con las señales explorado(x, y, fase), dobleToque() y ajustado(dirección). Así funciona el modo exploración de Hegel, Juegos y esta ayuda. La capa que pone Runik no tiene nombre, así que TalkBack no dice nada propio al apoyar el dedo.",
           "El ajuste de no videntes de Runik se lee del Settings, clave noVidente, sin categoría en la ventana 1 y con categoría instanciaN en las otras."] },
     { id: "dispositivo", titulo: "Vibración, pantalla y GPS",
       p: ["Objeto dispositivo: vibrar(ms), vibrarPatron(lista), cancelarVibracion(), pantallaEncendida, brillo(valor), limitarFps(60) y pedirUbicacion().",
