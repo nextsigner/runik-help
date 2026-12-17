@@ -5,6 +5,8 @@
 // todo, el más nuevo primero) y, si cambia cómo se usa, en la sección que corresponda.
 
 var novedades = [
+    { fecha: "2026-12-17", titulo: "Orientación fija de la pantalla",
+      texto: "Una aplicación puede dejar la pantalla siempre vertical o siempre horizontal, aunque se gire el celular, con dispositivo.orientacion. La usa im1, que ahora se ve siempre vertical. Hace falta instalar la APK nueva de Runik." },
     { fecha: "2026-12-17", titulo: "Plugins en C++",
       texto: "Runik puede descargar y cargar plugins hechos en C++ sin compilar la APK de nuevo. El primero es runik-fluidsynth-plugin, que toca instrumentos y archivos MIDI. Lo usa la flauta im1, que ahora cambia de tonalidad con la inclinación y con la distancia al norte. Hace falta instalar la APK nueva de Runik." },
     { fecha: "2026-12-14", titulo: "TalkBack ya no dice Exploración",
@@ -126,7 +128,8 @@ var avanzado = [
           "accesibilidad.exploracionPropia = true: con TalkBack, Runik le pasa el dedo a la aplicación con las señales explorado(x, y, fase), dobleToque() y ajustado(dirección). Así funciona el modo exploración de Hegel, Juegos y esta ayuda. La capa que pone Runik no tiene nombre, así que TalkBack no dice nada propio al apoyar el dedo.",
           "El ajuste de no videntes de Runik se lee del Settings, clave noVidente, sin categoría en la ventana 1 y con categoría instanciaN en las otras."] },
     { id: "dispositivo", titulo: "Vibración, pantalla y GPS",
-      p: ["Objeto dispositivo: vibrar(ms), vibrarPatron(lista), cancelarVibracion(), pantallaEncendida, brillo(valor), limitarFps(60) y pedirUbicacion().",
+      p: ["Objeto dispositivo: vibrar(ms), vibrarPatron(lista), cancelarVibracion(), pantallaEncendida, brillo(valor), limitarFps(60), orientacion(modo) y pedirUbicacion().",
+          "dispositivo.orientacion(\"vertical\") deja la pantalla fija aunque se gire el celular. También \"horizontal\", o \"libre\" para volver a lo normal.",
           "La vibración se manda como alarma, así suena aunque el teléfono esté en silencio.",
           "Para el GPS se usa PositionSource de QtPositioning, después de dispositivo.pedirUbicacion().",
           "Objeto ventana: imagen en imagen de Android con ventana.entrarPiP(ancho, alto) y ventana.autoPiP(true, ancho, alto)."] },
