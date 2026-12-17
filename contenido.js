@@ -5,6 +5,8 @@
 // todo, el más nuevo primero) y, si cambia cómo se usa, en la sección que corresponda.
 
 var novedades = [
+    { fecha: "2026-12-17", titulo: "Plugins en C++",
+      texto: "Runik puede descargar y cargar plugins hechos en C++ sin compilar la APK de nuevo. El primero es runik-fluidsynth-plugin, que toca instrumentos y archivos MIDI. Lo usa la flauta im1, que ahora cambia de tonalidad con la inclinación y con la distancia al norte. Hace falta instalar la APK nueva de Runik." },
     { fecha: "2026-12-14", titulo: "TalkBack ya no dice Exploración",
       texto: "Con TalkBack prendido, en las apps con modo exploración (Hegel, Juegos, Paula Fitness y esta ayuda) Runik ya no dice la palabra Exploración cada vez que se apoya el dedo: solo se escucha lo que dice la app." },
     { fecha: "2026-12-13", titulo: "Enlaces con datos para la app",
@@ -132,6 +134,14 @@ var avanzado = [
       p: ["Runik trae QtTextToSpeech: una aplicación puede usar TextToSpeech para hablar.",
           "Runik trae QtSensors: acelerómetro, brújula, giroscopio y más. Lo usa por ejemplo el instrumento im1.",
           "Como las aplicaciones vienen de GitHub, el compilador no las revisa. Por eso Runik tiene archivos Modulos*.qml en su qrc, que solo sirven para que esos módulos entren en la APK."] },
+    { id: "plugins", titulo: "Plugins en C++: objeto plugins",
+      p: ["Un plugin es una librería hecha en C++ con Qt que Runik carga mientras está funcionando. Se guarda en un repositorio de GitHub de nextsigner, con la librería compilada en la carpeta lib.",
+          "plugins.cargar(nombre) carga un plugin ya descargado y devuelve verdadero si salió bien. Si no, el motivo está en plugins.error.",
+          "plugins.instalar(nombre) lo descarga de GitHub, lo carga y avisa con la señal instalado(nombre, ok, error). La señal progreso informa los bytes descargados.",
+          "También hay cargado, descargado, version y carpeta, con el nombre del plugin, y plugins.abi, el tipo de procesador.",
+          "runik-fluidsynth-plugin agrega el tipo FluidSynth: tocar(canal, nota, fuerza), soltar, programa para elegir el instrumento, afinar en semitonos, cargarMidi, reproducir, pausar y detener. Abriendo ese repositorio en Runik se prueba y se actualiza el plugin.",
+          "El import del módulo va dentro de createQmlObject, después de cargar el plugin. El plugin tiene que estar compilado con la misma versión de Qt que Runik. Más detalles en PLUGINS.md, en el repositorio runik."],
+      codigo: "if (plugins.cargar(\"runik-fluidsynth-plugin\")) {\n    let s = Qt.createQmlObject(\"import runik.FluidSynth; FluidSynth { }\", app)\n    s.soundFont = plugins.carpeta(\"runik-fluidsynth-plugin\") + \"/soundfonts/TimGM6mb.sf2\"\n    s.programa(16, 73)   // canal 16: flauta\n    s.tocar(16, 72)      // DO\n}" },
     { id: "3d", titulo: "QtQuick3D y partículas",
       p: ["Runik trae QtQuick3D: View3D, cámaras, luces, modelos y materiales para escenas 3D, como el sistema solar y zoolar.",
           "También trae QtQuick3D.Particles3D: ParticleSystem3D, ParticleEmitter3D, SpriteParticle3D y Gravity3D, que usa turf para el polvo de los caballos y el humo de los autos.",
