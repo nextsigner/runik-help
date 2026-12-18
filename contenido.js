@@ -5,6 +5,8 @@
 // todo, el más nuevo primero) y, si cambia cómo se usa, en la sección que corresponda.
 
 var novedades = [
+    { fecha: "2026-12-17", titulo: "Plugin para grabar audio",
+      texto: "Nuevo plugin runik-audio-record-plugin: graba el micrófono y guarda el audio en el dispositivo, en la carpeta Documents/Grabaciones, como archivo WAV. Para probarlo, abrir https://github.com/nextsigner/runik-audio-record-plugin con Actualizar. Necesita una APK de Runik que cargue plugins." },
     { fecha: "2026-12-17", titulo: "Orientación fija de la pantalla",
       texto: "Una aplicación puede dejar la pantalla siempre vertical o siempre horizontal, aunque se gire el celular, con dispositivo.orientacion. La usa im1, que ahora se ve siempre vertical. Hace falta instalar la APK nueva de Runik." },
     { fecha: "2026-12-17", titulo: "Plugins en C++",
@@ -143,6 +145,7 @@ var avanzado = [
           "plugins.instalar(nombre) lo descarga de GitHub, lo carga y avisa con la señal instalado(nombre, ok, error). La señal progreso informa los bytes descargados.",
           "También hay cargado, descargado, version y carpeta, con el nombre del plugin, y plugins.abi, el tipo de procesador.",
           "runik-fluidsynth-plugin agrega el tipo FluidSynth: tocar(canal, nota, fuerza), soltar, programa para elegir el instrumento, afinar en semitonos, cargarMidi, reproducir, pausar y detener. Abriendo ese repositorio en Runik se prueba y se actualiza el plugin.",
+          "runik-audio-record-plugin agrega el tipo AudioRecord, de import runik.AudioRecord: grabar() empieza a grabar el micrófono y detener() guarda el archivo WAV en Documents/Grabaciones. Avisa con las señales guardado(archivo, duracion) y fallo(error). La app tiene que quedar a la vista mientras graba, porque Android silencia el micrófono de las que no se ven.",
           "El import del módulo va dentro de createQmlObject, después de cargar el plugin. El plugin tiene que estar compilado con la misma versión de Qt que Runik. Más detalles en PLUGINS.md, en el repositorio runik."],
       codigo: "if (plugins.cargar(\"runik-fluidsynth-plugin\")) {\n    let s = Qt.createQmlObject(\"import runik.FluidSynth; FluidSynth { }\", app)\n    s.soundFont = plugins.carpeta(\"runik-fluidsynth-plugin\") + \"/soundfonts/TimGM6mb.sf2\"\n    s.programa(16, 73)   // canal 16: flauta\n    s.tocar(16, 72)      // DO\n}" },
     { id: "3d", titulo: "QtQuick3D y partículas",
