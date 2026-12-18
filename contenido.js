@@ -5,6 +5,8 @@
 // todo, el más nuevo primero) y, si cambia cómo se usa, en la sección que corresponda.
 
 var novedades = [
+    { fecha: "2026-12-17", titulo: "audio-mix y mezcla de pistas",
+      texto: "Nueva aplicación audio-mix, para armar demos de canciones: una pista fija arriba y, abajo, las voces que se graban con el celular, cada una en su lugar y ajustable. Los proyectos se guardan en la PC con wsrun. Para usarla, abrir https://github.com/nextsigner/audio-mix con Actualizar. Necesita el plugin runik-audio-record-plugin 1.1.0, que ahora también mezcla varias pistas." },
     { fecha: "2026-12-17", titulo: "Plugin para grabar audio",
       texto: "Nuevo plugin runik-audio-record-plugin: graba el micrófono y guarda el audio en el dispositivo, en la carpeta Documents/Grabaciones, como archivo WAV. Para probarlo, abrir https://github.com/nextsigner/runik-audio-record-plugin con Actualizar. Necesita una APK de Runik que cargue plugins." },
     { fecha: "2026-12-17", titulo: "Orientación fija de la pantalla",
@@ -146,6 +148,7 @@ var avanzado = [
           "También hay cargado, descargado, version y carpeta, con el nombre del plugin, y plugins.abi, el tipo de procesador.",
           "runik-fluidsynth-plugin agrega el tipo FluidSynth: tocar(canal, nota, fuerza), soltar, programa para elegir el instrumento, afinar en semitonos, cargarMidi, reproducir, pausar y detener. Abriendo ese repositorio en Runik se prueba y se actualiza el plugin.",
           "runik-audio-record-plugin agrega el tipo AudioRecord, de import runik.AudioRecord: grabar() empieza a grabar el micrófono y detener() guarda el archivo WAV en Documents/Grabaciones. Avisa con las señales guardado(archivo, duracion) y fallo(error). La app tiene que quedar a la vista mientras graba, porque Android silencia el micrófono de las que no se ven.",
+          "El mismo plugin agrega Multipista, para que varias pistas suenen juntas sin correrse y grabar voces encima, y Transferencia, para subir y bajar archivos por HTTP. Los usa audio-mix.",
           "El import del módulo va dentro de createQmlObject, después de cargar el plugin. El plugin tiene que estar compilado con la misma versión de Qt que Runik. Más detalles en PLUGINS.md, en el repositorio runik."],
       codigo: "if (plugins.cargar(\"runik-fluidsynth-plugin\")) {\n    let s = Qt.createQmlObject(\"import runik.FluidSynth; FluidSynth { }\", app)\n    s.soundFont = plugins.carpeta(\"runik-fluidsynth-plugin\") + \"/soundfonts/TimGM6mb.sf2\"\n    s.programa(16, 73)   // canal 16: flauta\n    s.tocar(16, 72)      // DO\n}" },
     { id: "3d", titulo: "QtQuick3D y partículas",
