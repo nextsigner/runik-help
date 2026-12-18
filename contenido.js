@@ -5,6 +5,8 @@
 // todo, el más nuevo primero) y, si cambia cómo se usa, en la sección que corresponda.
 
 var novedades = [
+    { fecha: "2026-12-18", titulo: "Runik se actualiza solo",
+      texto: "Desde la versión v1.12.18.0, al abrir Runik se revisa una vez por día si hay una versión nueva y pregunta si querés actualizar. Si aceptás, descarga el APK que corresponde a tu equipo y abre el instalador de Android. También aparece Actualizar Runik en el menú. Esta primera vez hay que instalar la APK a mano." },
     { fecha: "2026-12-18", titulo: "Apps que siguen con la pantalla bloqueada",
       texto: "Una aplicación puede seguir funcionando y hablando con la pantalla bloqueada, con dispositivo.segundoPlano. La usa Movete, que se quedaba callada en medio de la rutina al bloquearse el celular. Además, una aplicación puede saber si su ícono ya está en la pantalla de inicio, con unik.runikDesktopShortcutExists. Movete lo usa para crear su ícono solo si no existe. Hace falta instalar la APK nueva de Runik." },
     { fecha: "2026-12-17", titulo: "audio-mix y mezcla de pistas",
@@ -72,7 +74,14 @@ var basico = [
           "Historial, Ajustes, ¿Cómo se usa?, ¿Cómo usar Runik?, Compartir Runik, Acerca de, Contacto y Términos y condiciones.",
           "Ajustes: cambiar el tamaño del texto de Runik y borrar la copia descargada, la caché, de una aplicación.",
           "¿Cómo usar Runik?: abre esta ayuda, siempre actualizada.",
-          "Compartir Runik: comparte el enlace para descargar Runik."] },
+          "Compartir Runik: comparte el enlace para descargar Runik.",
+          "Actualizar Runik: aparece solo cuando hay una versión nueva."] },
+    { id: "actualizar-runik", titulo: "Actualizar Runik",
+      p: ["Una vez por día, al abrirse, Runik revisa si hay una versión nueva. Necesita internet.",
+          "Actualizar ahora: descarga la versión nueva y abre el instalador de Android, donde hay que tocar Instalar. Al terminar, abrí Runik de nuevo.",
+          "La primera vez, Android pide permiso para que Runik instale aplicaciones. Activalo, volvé a Runik y elegí Instalar.",
+          "Ahora no: vuelve a preguntar otro día. No volver a avisar: no pregunta más por esa versión, pero avisa cuando salga otra.",
+          "La versión instalada se ve en el menú, en Acerca de."] },
     { id: "enlaces", titulo: "Enlaces y WhatsApp",
       p: ["Runik entiende enlaces como runik://git=https://github.com/nextsigner/movete.",
           "También entiende direcciones con ?param= al final: param=git actualiza y abre la aplicación, param=folder abre una carpeta del teléfono y param=window la abre en otra ventana.",
@@ -190,6 +199,9 @@ var avanzado = [
     { id: "compilar", titulo: "Compilar Runik",
       p: ["Runik se compila siempre con qmake, con el archivo runik.pro, en Qt 6.11.1.",
           "Hay dos APK: arm64-v8a, de 64 bits, y armeabi-v7a, de 32 bits, por ejemplo para la radio del auto.",
-          "El script apk_release.sh copia el APK firmado a la carpeta de APKs con el nombre runik_v, versión, mes, día y número de compilación del día. La versión es el año menos 2025.",
+          "El número de versión lo define Claude y llega con git pull, en el archivo VERSION. Es v, año menos 2025, mes, día y número de versión del día, por ejemplo v1.12.18.0.",
+          "El script deploy_to_release.sh informa esa versión, revisa que los APK compilados la tengan y los sube a Releases. De ahí los toma el aviso de actualización. Hay que subir también el de 32 bits para que esos equipos se actualicen.",
+          "apk_release.sh copia el APK firmado a la carpeta de APKs, con la versión y la arquitectura en el nombre.",
+          "Objeto actualizador: version, disponible, revisarDelDia(), actualizar(), cancelar() y noAvisarMas(). Más detalles en ACTUALIZAR.md del repositorio runik.",
           "Los errores de las aplicaciones QML se ven en la ventana de log de Runik."] }
 ]
