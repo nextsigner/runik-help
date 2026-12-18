@@ -5,6 +5,8 @@
 // todo, el más nuevo primero) y, si cambia cómo se usa, en la sección que corresponda.
 
 var novedades = [
+    { fecha: "2026-12-18", titulo: "Apps que siguen con la pantalla bloqueada",
+      texto: "Una aplicación puede seguir funcionando y hablando con la pantalla bloqueada, con dispositivo.segundoPlano. La usa Movete, que se quedaba callada en medio de la rutina al bloquearse el celular. Además, una aplicación puede saber si su ícono ya está en la pantalla de inicio, con unik.runikDesktopShortcutExists. Movete lo usa para crear su ícono solo si no existe. Hace falta instalar la APK nueva de Runik." },
     { fecha: "2026-12-17", titulo: "audio-mix y mezcla de pistas",
       texto: "Nueva aplicación audio-mix, para armar demos de canciones: una pista fija arriba y, abajo, las voces que se graban con el celular, cada una en su lugar y ajustable. Los proyectos se guardan en la PC con wsrun. Para usarla, abrir https://github.com/nextsigner/audio-mix con Actualizar. Necesita el plugin runik-audio-record-plugin 1.1.0, que ahora también mezcla varias pistas." },
     { fecha: "2026-12-17", titulo: "Plugin para grabar audio",
@@ -104,7 +106,7 @@ var avanzado = [
           "Archivos: getFile(ruta), setFile(ruta, texto), fileExist, folderExist, mkdir, deleteFile, deleteFolder, cpFile(origen, destino), getFileList(carpeta, tipos) y cd(carpeta).",
           "Descargas: downloadGitHubZip(url, nombreZip) con las señales downloadProgress y downloadFinished(ok, archivo), y uncompressZip(zip, carpeta).",
           "Red: getLocalIps() devuelve las direcciones IP del equipo; getHttpFile(url) descarga un archivo.",
-          "Otras: encData y decData cifran texto con usuario y clave; createRunikDesktopShortcut crea un ícono en la pantalla de inicio; addImportPath agrega rutas de módulos; clearComponentCache limpia la caché de QML."],
+          "Otras: encData y decData cifran texto con usuario y clave; createRunikDesktopShortcut crea un ícono en la pantalla de inicio; runikDesktopShortcutExists(\"movete\") dice si ya hay un ícono de esa app; addImportPath agrega rutas de módulos; clearComponentCache limpia la caché de QML."],
       codigo: "let carpeta = unik.getPath(3) + \"/miapp\"\nif (!unik.folderExist(carpeta)) unik.mkdir(carpeta)\nunik.setFile(carpeta + \"/datos.json\", JSON.stringify({ puntos: 10 }))\nlet datos = JSON.parse(unik.getFile(carpeta + \"/datos.json\"))" },
     { id: "reiniciar", titulo: "Reiniciar Runik y parámetros",
       p: ["unik.reiniciar(pedido) cierra Runik y lo vuelve a abrir con un pedido. En Android lo hace una actividad en otro proceso, RunikFenix, porque Qt no puede volver a arrancar en el mismo proceso.",
@@ -132,7 +134,8 @@ var avanzado = [
           "accesibilidad.exploracionPropia = true: con TalkBack, Runik le pasa el dedo a la aplicación con las señales explorado(x, y, fase), dobleToque() y ajustado(dirección). Así funciona el modo exploración de Hegel, Juegos y esta ayuda. La capa que pone Runik no tiene nombre, así que TalkBack no dice nada propio al apoyar el dedo.",
           "El ajuste de no videntes de Runik se lee del Settings, clave noVidente, sin categoría en la ventana 1 y con categoría instanciaN en las otras."] },
     { id: "dispositivo", titulo: "Vibración, pantalla y GPS",
-      p: ["Objeto dispositivo: vibrar(ms), vibrarPatron(lista), cancelarVibracion(), pantallaEncendida, brillo(valor), limitarFps(60), orientacion(modo) y pedirUbicacion().",
+      p: ["Objeto dispositivo: vibrar(ms), vibrarPatron(lista), cancelarVibracion(), pantallaEncendida, brillo(valor), limitarFps(60), orientacion(modo), segundoPlano(activo, texto) y pedirUbicacion().",
+          "dispositivo.segundoPlano(true, \"texto\") deja que la app siga funcionando y hablando con la pantalla bloqueada. Hay que llamarlo con la app a la vista, y con false al pausar o terminar, porque gasta batería.",
           "dispositivo.orientacion(\"vertical\") deja la pantalla fija aunque se gire el celular. También \"horizontal\", o \"libre\" para volver a lo normal.",
           "La vibración se manda como alarma, así suena aunque el teléfono esté en silencio.",
           "Para el GPS se usa PositionSource de QtPositioning, después de dispositivo.pedirUbicacion().",
