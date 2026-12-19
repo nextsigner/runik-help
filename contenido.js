@@ -5,6 +5,8 @@
 // todo, el más nuevo primero) y, si cambia cómo se usa, en la sección que corresponda.
 
 var novedades = [
+    { fecha: "2026-12-19", titulo: "Plugin para conectar aparatos por USB y Bluetooth",
+      texto: "Nuevo plugin runik-conexion-plugin: las aplicaciones pueden mandar y recibir datos de placas Arduino y ESP32, robots, lectores ELM327 del auto, impresoras de tickets y sensores, por cable USB OTG, Bluetooth o Bluetooth de bajo consumo. Para probarlo, abrir https://github.com/nextsigner/runik-conexion-plugin con Actualizar. El Bluetooth necesita Runik v1.12.19.0 o más nuevo. El USB funciona también con la versión anterior." },
     { fecha: "2026-12-18", titulo: "Plugin para elegir la salida de audio",
       texto: "Nuevo plugin runik-acm-plugin: una aplicación puede elegir por qué salida suena cada audio, por ejemplo la música por el parlante Bluetooth y la voz por el celular. Para probarlo, abrir https://github.com/nextsigner/runik-acm-plugin con Actualizar. No hace falta otra APK de Runik. Las aplicaciones que no usan el plugin siguen sonando como siempre." },
     { fecha: "2026-12-18", titulo: "Runik se actualiza solo",
@@ -164,6 +166,7 @@ var avanzado = [
           "runik-audio-record-plugin agrega el tipo AudioRecord, de import runik.AudioRecord: grabar() empieza a grabar el micrófono y detener() guarda el archivo WAV en Documents/Grabaciones. Avisa con las señales guardado(archivo, duracion) y fallo(error). La app tiene que quedar a la vista mientras graba, porque Android silencia el micrófono de las que no se ven.",
           "El mismo plugin agrega Multipista, para que varias pistas suenen juntas sin correrse y grabar voces encima, y Transferencia, para subir y bajar archivos por HTTP. Los usa audio-mix.",
           "runik-acm-plugin agrega tres tipos, de import runik.Acm: Salidas, con la lista de lo que está conectado; Reproductor, para música y sonidos; y Voz, para texto a voz. En los dos últimos, la propiedad salida elige por dónde suena y suenaPor dice por dónde salió.",
+          "runik-conexion-plugin agrega dos tipos, de import runik.Conexion: Aparatos, con la lista de lo que se puede conectar por USB y Bluetooth; y Conexion, para mandar con enviarLinea y recibir con la señal linea. También permite usar las características de los aparatos BLE con suscribir, leer y escribir. El Bluetooth necesita Runik v1.12.19.0 o más nuevo.",
           "El import del módulo va dentro de createQmlObject, después de cargar el plugin. El plugin tiene que estar compilado con la misma versión de Qt que Runik. Más detalles en PLUGINS.md, en el repositorio runik."],
       codigo: "if (plugins.cargar(\"runik-fluidsynth-plugin\")) {\n    let s = Qt.createQmlObject(\"import runik.FluidSynth; FluidSynth { }\", app)\n    s.soundFont = plugins.carpeta(\"runik-fluidsynth-plugin\") + \"/soundfonts/TimGM6mb.sf2\"\n    s.programa(16, 73)   // canal 16: flauta\n    s.tocar(16, 72)      // DO\n}" },
     { id: "3d", titulo: "QtQuick3D y partículas",
