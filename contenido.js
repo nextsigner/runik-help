@@ -5,6 +5,8 @@
 // todo, el más nuevo primero) y, si cambia cómo se usa, en la sección que corresponda.
 
 var novedades = [
+    { fecha: "2026-12-19", titulo: "Plugin de video",
+      texto: "Nuevo plugin runik-video-plugin: un reproductor de video más potente, con más formatos, subtítulos grandes con fondo negro, lectura de subtítulos en voz alta, elección de la pista de audio, velocidad, listas M3U8 y cámaras de red. Para probarlo, abrir https://github.com/nextsigner/runik-video-plugin con Actualizar, mejor con Wi-Fi porque es pesado. No hace falta otra APK de Runik." },
     { fecha: "2026-12-19", titulo: "Runik adaptado para no videntes",
       texto: "Desde la versión v1.12.19.2, si elegís el modo para no videntes toda la pantalla de Runik cambia: opciones grandes, una debajo de la otra, que se escuchan al pasar un dedo y se eligen con doble toque. También los términos, las descargas y los errores. El doble toque es lento, el mismo de Paula Fitness, y ahora también en la pregunta del primer inicio. El modo se activa o desactiva desde Ajustes." },
     { fecha: "2026-12-19", titulo: "La pantalla de Runik se actualiza sola",
@@ -181,6 +183,7 @@ var avanzado = [
           "runik-acm-plugin agrega tres tipos, de import runik.Acm: Salidas, con la lista de lo que está conectado; Reproductor, para música y sonidos; y Voz, para texto a voz. En los dos últimos, la propiedad salida elige por dónde suena y suenaPor dice por dónde salió.",
           "runik-conexion-plugin agrega dos tipos, de import runik.Conexion: Aparatos, con la lista de lo que se puede conectar por USB y Bluetooth; y Conexion, para mandar con enviarLinea y recibir con la señal linea. También permite usar las características de los aparatos BLE con suscribir, leer y escribir. El Bluetooth necesita Runik v1.12.19.0 o más nuevo.",
           "runik-stream-plugin agrega el tipo Transmision, de import runik.Stream: con servidor y clave, iniciar() transmite la pantalla en vivo y detener() termina. La propiedad oculta pone la imagen en negro. Necesita Runik v1.12.19.1 o más nuevo.",
+          "runik-video-plugin agrega el tipo Reproductor, de import runik.Video: con la propiedad fuente abre un archivo o una dirección, y tiene pistas, subtítulos, velocidad, volumen y zoom. La propiedad subtitulo da el texto que se está mostrando.",
           "El import del módulo va dentro de createQmlObject, después de cargar el plugin. El plugin tiene que estar compilado con la misma versión de Qt que Runik. Más detalles en PLUGINS.md, en el repositorio runik."],
       codigo: "if (plugins.cargar(\"runik-fluidsynth-plugin\")) {\n    let s = Qt.createQmlObject(\"import runik.FluidSynth; FluidSynth { }\", app)\n    s.soundFont = plugins.carpeta(\"runik-fluidsynth-plugin\") + \"/soundfonts/TimGM6mb.sf2\"\n    s.programa(16, 73)   // canal 16: flauta\n    s.tocar(16, 72)      // DO\n}" },
     { id: "3d", titulo: "QtQuick3D y partículas",
