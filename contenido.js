@@ -5,6 +5,8 @@
 // todo, el más nuevo primero) y, si cambia cómo se usa, en la sección que corresponda.
 
 var novedades = [
+    { fecha: "2026-12-19", titulo: "ipcam graba las cámaras",
+      texto: "Viendo una cámara en grande, ipcam ahora graba en el celular con el botón rojo o la barra espaciadora, y con el botón AUTO esa cámara se graba sola cuando detecta algo. Se cambia de cámara deslizando o con las flechas del teclado, y Escape vuelve como el botón atrás. Para grabar necesita runik-vision-plugin 1.2.0, que agrega el tipo Grabador para usarlo en otras apps. No hace falta otra APK de Runik." },
     { fecha: "2026-12-19", titulo: "Cámaras del DVR",
       texto: "Nueva aplicación ipcam: muestra las cámaras de un DVR en el celular y avisa con vibración y con voz cuando aparece una persona o un vehículo, no un animal. Dos vibraciones son una persona y una larga es un vehículo. También puede decirlo en voz alta y guardar una foto. Para usarla, abrir https://github.com/nextsigner/ipcam con Actualizar, en la misma red Wi-Fi que el DVR. Sirve para DVR Dahua, Hikvision y otros: se elige en Ajustes, Datos del DVR. Necesita runik-vision-plugin 1.1.0 o más nuevo, que ahora también avisa solo por lo que se mueve. No hace falta otra APK de Runik." },
     { fecha: "2026-12-19", titulo: "Plugin que reconoce objetos con la cámara",
