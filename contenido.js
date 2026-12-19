@@ -5,6 +5,8 @@
 // todo, el más nuevo primero) y, si cambia cómo se usa, en la sección que corresponda.
 
 var novedades = [
+    { fecha: "2026-12-19", titulo: "Plugin que reconoce objetos con la cámara",
+      texto: "Nuevo plugin runik-vision-plugin: dice qué hay adelante, de qué lado y si está cerca, ayuda a encontrar un objeto y también vigila un lugar, con aviso de voz y foto. Usa la cámara del celular o una cámara de red, y no necesita internet. Puede equivocarse: no reemplaza al bastón ni sirve para cruzar la calle. Para probarlo, abrir https://github.com/nextsigner/runik-vision-plugin con Actualizar. No hace falta otra APK de Runik." },
     { fecha: "2026-12-19", titulo: "Plugin de video",
       texto: "Nuevo plugin runik-video-plugin: un reproductor de video más potente, con más formatos, subtítulos grandes con fondo negro, lectura de subtítulos en voz alta, elección de la pista de audio, velocidad, listas M3U8 y cámaras de red. Para probarlo, abrir https://github.com/nextsigner/runik-video-plugin con Actualizar, mejor con Wi-Fi porque es pesado. No hace falta otra APK de Runik." },
     { fecha: "2026-12-19", titulo: "Runik adaptado para no videntes",
@@ -184,6 +186,7 @@ var avanzado = [
           "runik-conexion-plugin agrega dos tipos, de import runik.Conexion: Aparatos, con la lista de lo que se puede conectar por USB y Bluetooth; y Conexion, para mandar con enviarLinea y recibir con la señal linea. También permite usar las características de los aparatos BLE con suscribir, leer y escribir. El Bluetooth necesita Runik v1.12.19.0 o más nuevo.",
           "runik-stream-plugin agrega el tipo Transmision, de import runik.Stream: con servidor y clave, iniciar() transmite la pantalla en vivo y detener() termina. La propiedad oculta pone la imagen en negro. Necesita Runik v1.12.19.1 o más nuevo.",
           "runik-video-plugin agrega el tipo Reproductor, de import runik.Video: con la propiedad fuente abre un archivo o una dirección, y tiene pistas, subtítulos, velocidad, volumen y zoom. La propiedad subtitulo da el texto que se está mostrando.",
+          "runik-vision-plugin agrega el tipo Vision, de import runik.Vision: con el videoSink de un VideoOutput, objetos da la lista de lo que se ve y describir() lo dice en palabras. La propiedad orientar avisa lo que va apareciendo con la señal decir, buscar guía hacia un objeto y vigilar avisa con la señal alarma.",
           "El import del módulo va dentro de createQmlObject, después de cargar el plugin. El plugin tiene que estar compilado con la misma versión de Qt que Runik. Más detalles en PLUGINS.md, en el repositorio runik."],
       codigo: "if (plugins.cargar(\"runik-fluidsynth-plugin\")) {\n    let s = Qt.createQmlObject(\"import runik.FluidSynth; FluidSynth { }\", app)\n    s.soundFont = plugins.carpeta(\"runik-fluidsynth-plugin\") + \"/soundfonts/TimGM6mb.sf2\"\n    s.programa(16, 73)   // canal 16: flauta\n    s.tocar(16, 72)      // DO\n}" },
     { id: "3d", titulo: "QtQuick3D y partículas",
