@@ -5,6 +5,8 @@
 // todo, el más nuevo primero) y, si cambia cómo se usa, en la sección que corresponda.
 
 var novedades = [
+    { fecha: "2026-12-19", titulo: "ipcam: áreas de detección y videos en la PC",
+      texto: "En ipcam cada cámara puede tener una o varias áreas dibujadas: lo que pasa fuera de ellas no avisa, no se graba y no se marca. Y si en la PC está prendido wsrun, los videos grabados pasan solos a la PC y se borran del celular. La lista muestra dónde está cada uno, aunque la PC esté apagada. Necesita wsrun 1.5, y runik-vision-plugin 1.3.0 para usar varias áreas. No hace falta otra APK de Runik." },
     { fecha: "2026-12-19", titulo: "ipcam graba las cámaras",
       texto: "Viendo una cámara en grande, ipcam ahora graba en el celular con el botón rojo o la barra espaciadora, y con el botón AUTO esa cámara se graba sola cuando detecta algo. Se cambia de cámara deslizando o con las flechas del teclado, y Escape vuelve como el botón atrás. Para grabar necesita runik-vision-plugin 1.2.0, que agrega el tipo Grabador para usarlo en otras apps. No hace falta otra APK de Runik." },
     { fecha: "2026-12-19", titulo: "Cámaras del DVR",
