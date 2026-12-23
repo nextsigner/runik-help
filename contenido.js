@@ -5,6 +5,8 @@
 // todo, el más nuevo primero) y, si cambia cómo se usa, en la sección que corresponda.
 
 var novedades = [
+    { fecha: "2026-12-22", titulo: "audio-mix: elegir el micrófono",
+      texto: "audio-mix ahora graba y monitorea siempre con el micrófono del celular, aunque haya un auricular o un adaptador USB-C a jack conectado. En el modo avanzado, el botón Micrófono deja elegir otro de los conectados. Y arriba a la derecha hay siempre un botón, Más o Menos, para pasar del modo simple al avanzado. Necesita runik-audio-record-plugin 1.10.0. No hace falta otra APK de Runik." },
     { fecha: "2026-12-19", titulo: "ipcam: áreas de detección y videos en la PC",
       texto: "En ipcam cada cámara puede tener una o varias áreas dibujadas: lo que pasa fuera de ellas no avisa, no se graba y no se marca. Y si en la PC está prendido wsrun, los videos grabados pasan solos a la PC y se borran del celular. La lista muestra dónde está cada uno, aunque la PC esté apagada. Necesita wsrun 1.5, y runik-vision-plugin 1.3.0 para usar varias áreas. No hace falta otra APK de Runik." },
     { fecha: "2026-12-19", titulo: "ipcam graba las cámaras",
@@ -189,7 +191,7 @@ var avanzado = [
           "También hay cargado, descargado, version y carpeta, con el nombre del plugin, y plugins.abi, el tipo de procesador.",
           "runik-fluidsynth-plugin agrega el tipo FluidSynth: tocar(canal, nota, fuerza), soltar, programa para elegir el instrumento, afinar en semitonos, cargarMidi, reproducir, pausar y detener. Abriendo ese repositorio en Runik se prueba y se actualiza el plugin.",
           "runik-audio-record-plugin agrega el tipo AudioRecord, de import runik.AudioRecord: grabar() empieza a grabar el micrófono y detener() guarda el archivo WAV en Documents/Grabaciones. Avisa con las señales guardado(archivo, duracion) y fallo(error). La app tiene que quedar a la vista mientras graba, porque Android silencia el micrófono de las que no se ven.",
-          "El mismo plugin agrega Multipista, para que varias pistas suenen juntas sin correrse y grabar voces encima, y Transferencia, para subir y bajar archivos por HTTP. Los usa audio-mix.",
+          "El mismo plugin agrega Multipista, para que varias pistas suenen juntas sin correrse y grabar voces encima, y Transferencia, para subir y bajar archivos por HTTP. Los usa audio-mix. Desde la versión 1.10.0, Multipista usa el micrófono del celular aunque haya un auricular o un adaptador USB: microfonos() da los conectados y la propiedad microfono elige otro.",
           "runik-acm-plugin agrega tres tipos, de import runik.Acm: Salidas, con la lista de lo que está conectado; Reproductor, para música y sonidos; y Voz, para texto a voz. En los dos últimos, la propiedad salida elige por dónde suena y suenaPor dice por dónde salió.",
           "runik-conexion-plugin agrega dos tipos, de import runik.Conexion: Aparatos, con la lista de lo que se puede conectar por USB y Bluetooth; y Conexion, para mandar con enviarLinea y recibir con la señal linea. También permite usar las características de los aparatos BLE con suscribir, leer y escribir. El Bluetooth necesita Runik v1.12.19.0 o más nuevo.",
           "runik-stream-plugin agrega el tipo Transmision, de import runik.Stream: con servidor y clave, iniciar() transmite la pantalla en vivo y detener() termina. La propiedad oculta pone la imagen en negro. Necesita Runik v1.12.19.1 o más nuevo.",
