@@ -5,6 +5,8 @@
 // todo, el más nuevo primero) y, si cambia cómo se usa, en la sección que corresponda.
 
 var novedades = [
+    { fecha: "2026-12-22", titulo: "im1 se toca con el teclado",
+      texto: "El instrumento im1 ahora se puede tocar con un teclado físico: de la A a la K son las notas graves y de la Q a la I las agudas. Cada tecla de la pantalla muestra la nota y la letra que la toca, y el tutorial marca en rojo cuál apretar. Control con las flechas izquierda y derecha cambia de instrumento, y Control con R empieza de nuevo el tutorial. No hace falta otra APK de Runik." },
     { fecha: "2026-12-22", titulo: "audio-mix: elegir el micrófono",
       texto: "audio-mix ahora graba y monitorea siempre con el micrófono del celular, aunque haya un auricular o un adaptador USB-C a jack conectado. En el modo avanzado, el botón Micrófono deja elegir otro de los conectados. Y arriba a la derecha hay siempre un botón, Más o Menos, para pasar del modo simple al avanzado. Necesita runik-audio-record-plugin 1.10.0. No hace falta otra APK de Runik." },
     { fecha: "2026-12-19", titulo: "ipcam: áreas de detección y videos en la PC",
