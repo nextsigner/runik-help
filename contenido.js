@@ -5,6 +5,8 @@
 // todo, el más nuevo primero) y, si cambia cómo se usa, en la sección que corresponda.
 
 var novedades = [
+    { fecha: "2026-12-24", titulo: "La pantalla de Runik, siempre la última",
+      texto: "Desde la APK v1.12.24.2, Runik muestra siempre la pantalla de runik-start, que se actualiza sola al encender. La que trae la APK queda oculta y aparece solo si no hay internet, o no se puede descargar, y no hay ninguna guardada en el equipo. Mientras la busca se ve Iniciando Runik. Los términos, la pregunta de accesibilidad y el aviso de APK nueva también se actualizan así. Hay que instalar la APK nueva. Las anteriores, desde la v1.12.19.2, ya abren la pantalla nueva cuando es más nueva que la suya." },
     { fecha: "2026-12-24", titulo: "Juegos: mandar audios a los otros jugadores",
       texto: "En todos los juegos de Juegos se puede mandar un audio de hasta 30 segundos, que a los demás de la mesa les suena solo. Para videntes es el botón Audio, al lado de Menú. En modo no vidente es la opción Enviar un audio, después de las cartas: se habla después de la vibración, doble toque lo envía y Atrás lo cancela. Aparece solo si se juega con otra persona y la PC tiene prendidos jsonwss y wsrun 1.7. Los audios quedan en la carpeta juegos/audios, en la PC y en el celular. Todos los celulares tienen que tocar Actualizar Juegos, salir de Runik y volver a abrirlo. No hace falta otra APK si Runik ya carga plugins." },
     { fecha: "2026-12-24", titulo: "Aviso antes de abrir la última aplicación",
@@ -99,7 +101,7 @@ var basico = [
           "La lista se descarga del archivo apps.json del repositorio runik. Si no hay internet, se usa la copia que trae la aplicación."] },
     { id: "opciones-inicio", titulo: "Auto cargar y actualización",
       p: ["Casilla Auto cargar última app: al abrir Runik, abre la última aplicación que usaste. Antes avisa y espera 3 segundos, por si querés cancelar y quedarte en Runik.",
-          "La pantalla de Runik se actualiza sola: al encender, si hay una más nueva, la descarga y la abre."] },
+          "La pantalla de Runik se actualiza sola: al encender, si hay una más nueva, la descarga y la abre. Sin internet, usa la última que descargó."] },
     { id: "modo-no-videntes", titulo: "Runik para no videntes",
       p: ["Con el modo para no videntes, Runik muestra el título arriba y hasta siete opciones grandes, de lado a lado de la pantalla.",
           "Pasá un dedo para escuchar lo que hay debajo. Tocá dos veces para elegir, sin apuro: podés dejar hasta un segundo entre los dos toques.",
@@ -252,8 +254,8 @@ var avanzado = [
           "Está explicado en INSTRUCCIONES.md, en el repositorio runik."],
       codigo: "{\n    \"35135112\": {\n        \"nombre\": \"Paula\",\n        \"runik\": { \"autoLoad\": true }\n    }\n}" },
     { id: "runik-start", titulo: "runik-start y la APK",
-      p: ["La pantalla principal de Runik está en Main.qml, dentro de la APK. También puede venir del repositorio runik-start, que se descarga solo si está activado Auto actualizar Runik.",
-          "Los cambios de la pantalla principal se prueban primero en runik-start y, cuando andan bien, se pasan al Main.qml de la APK.",
+      p: ["La pantalla principal de Runik es siempre la del repositorio runik-start, que se actualiza sola al encender. La copia que va dentro de la APK, Main.qml, se usa solo si no se pudo descargar y no hay ninguna guardada.",
+          "Los cambios se hacen en Main.qml, en el repositorio runik, y se copian a runik-start con el mismo número de versión.",
           "Los cambios en C++ o Java solo funcionan después de compilar la APK nueva."] },
     { id: "compilar", titulo: "Compilar Runik",
       p: ["Runik se compila siempre con qmake, con el archivo runik.pro, en Qt 6.11.1.",
