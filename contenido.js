@@ -5,6 +5,8 @@
 // todo, el más nuevo primero) y, si cambia cómo se usa, en la sección que corresponda.
 
 var novedades = [
+    { fecha: "2026-12-23", titulo: "Juegos: contra la computadora apenas entrás",
+      texto: "En modo no vidente, la primera opción de todos los juegos es ahora Jugar contra la computadora: se toca dos veces y empieza, sin red ni invitados. El Truco también la tiene, que antes solo se podía jugar contra otra persona. Para recibirlo, tocar Actualizar Juegos, salir de Runik y volver a abrirlo. No hace falta otra APK de Runik." },
     { fecha: "2026-12-23", titulo: "audio-mix: ambientes, duplicar y escuchar un solo clip",
       texto: "En audio-mix, los clips tienen el efecto Ambiente: baño, catedral, estadio, túnel, teléfono, radio vieja, bajo el agua y otra habitación, con 5 niveles. Control con D duplica el clip elegido justo debajo, con sus efectos. Y en las opciones de un audio, el botón Escuchando elige si al probar se oye solo ese audio o todo. Los ambientes necesitan runik-audio-record-plugin 1.12.0. No hace falta otra APK de Runik." },
     { fecha: "2026-12-23", titulo: "audio-mix: más efectos y ecualizador",
