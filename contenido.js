@@ -5,6 +5,8 @@
 // todo, el más nuevo primero) y, si cambia cómo se usa, en la sección que corresponda.
 
 var novedades = [
+    { fecha: "2026-12-24", titulo: "Número de usuario y ajustes a distancia",
+      texto: "Desde la pantalla de Runik v1.12.24.0 y en Juegos del 24 de diciembre, cada celular tiene un número de usuario de 8 dígitos. La primera vez, Runik pide un nombre o un apodo y se lo avisa, junto con el número, al desarrollador. En cada inicio, Runik y Juegos revisan si hay ajustes para ese usuario, por ejemplo saltear siempre la pantalla de Runik y abrir actualizada la última aplicación. El número se ve en el menú, en Acerca de. No hace falta otra APK de Runik: la pantalla se actualiza sola. En Juegos, tocar Actualizar Juegos." },
     { fecha: "2026-12-23", titulo: "Juegos: asistente al empezar",
       texto: "Juegos ahora arranca siempre en modo no vidente, sin cambiar el modo de Runik, y hace dos preguntas: a qué juego querés jugar y si querés jugar contra la computadora. Si contestás que sí, la partida empieza en el momento. Si contestás que no, aparecen primero Unirme a la mesa e Invitar. El nombre, la invitación, actualizar y salir están en Más opciones, donde también se puede pasar al modo para videntes hasta cerrar Juegos. Para recibirlo, tocar Actualizar Juegos, salir de Runik y volver a abrirlo. No hace falta otra APK de Runik." },
     { fecha: "2026-12-23", titulo: "Juegos: contra la computadora apenas entrás",
@@ -239,6 +241,12 @@ var avanzado = [
           "Al iniciar, Runik lo descarga. Si no puede, usa el apps.json que va en el qrc de la APK.",
           "Para agregar una aplicación, se suma una línea en los dos: el del repositorio funciona enseguida y el de la APK en la próxima compilación."],
       codigo: "[\n    { \"id\": \"ss\", \"nombre\": \"Sistema Solar\", \"url\": \"https://github.com/nextsigner/sistema-solar\" }\n]" },
+    { id: "instrucciones", titulo: "instrucciones.json",
+      p: ["En cada inicio, Runik y Juegos leen instrucciones.json de la raíz de la rama main del repositorio runik, y aplican lo que haya para el número de usuario de ese celular.",
+          "En runik se puede poner autoLoad, uIdApp, noVidente, escalaTexto y qml, que es código para correr dentro de Main.qml. En juegos, noVidente y qml.",
+          "Si el usuario no está en el archivo, se avisa por Pushover y se le pide el nombre. El archivo es público: conviene usar apodos.",
+          "Está explicado en INSTRUCCIONES.md, en el repositorio runik."],
+      codigo: "{\n    \"35135112\": {\n        \"nombre\": \"Paula\",\n        \"runik\": { \"autoLoad\": true }\n    }\n}" },
     { id: "runik-start", titulo: "runik-start y la APK",
       p: ["La pantalla principal de Runik está en Main.qml, dentro de la APK. También puede venir del repositorio runik-start, que se descarga solo si está activado Auto actualizar Runik.",
           "Los cambios de la pantalla principal se prueban primero en runik-start y, cuando andan bien, se pasan al Main.qml de la APK.",
