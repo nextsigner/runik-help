@@ -5,6 +5,8 @@
 // todo, el más nuevo primero) y, si cambia cómo se usa, en la sección que corresponda.
 
 var novedades = [
+    { fecha: "2026-12-24", titulo: "Para desarrolladores: publicar la APK",
+      texto: "El comando deploy_to_release.sh revisa juntas las APK de 64 y de 32 bits, dice qué versión tiene cada una y cuál falta compilar. No cambia nada en la aplicación." },
     { fecha: "2026-12-24", titulo: "La pantalla de Runik, siempre la última",
       texto: "Desde la APK v1.12.24.2, Runik muestra siempre la pantalla de runik-start, que se actualiza sola al encender. La que trae la APK queda oculta y aparece solo si no hay internet, o no se puede descargar, y no hay ninguna guardada en el equipo. Mientras la busca se ve Iniciando Runik. Los términos, la pregunta de accesibilidad y el aviso de APK nueva también se actualizan así. Hay que instalar la APK nueva. Las anteriores, desde la v1.12.19.2, ya abren la pantalla nueva cuando es más nueva que la suya." },
     { fecha: "2026-12-24", titulo: "Juegos: mandar audios a los otros jugadores",
