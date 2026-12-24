@@ -5,6 +5,8 @@
 // todo, el más nuevo primero) y, si cambia cómo se usa, en la sección que corresponda.
 
 var novedades = [
+    { fecha: "2026-12-23", titulo: "Juegos: asistente al empezar",
+      texto: "Juegos ahora arranca siempre en modo no vidente, sin cambiar el modo de Runik, y hace dos preguntas: a qué juego querés jugar y si querés jugar contra la computadora. Si contestás que sí, la partida empieza en el momento. Si contestás que no, aparecen primero Unirme a la mesa e Invitar. El nombre, la invitación, actualizar y salir están en Más opciones, donde también se puede pasar al modo para videntes hasta cerrar Juegos. Para recibirlo, tocar Actualizar Juegos, salir de Runik y volver a abrirlo. No hace falta otra APK de Runik." },
     { fecha: "2026-12-23", titulo: "Juegos: contra la computadora apenas entrás",
       texto: "En modo no vidente, la primera opción de todos los juegos es ahora Jugar contra la computadora: se toca dos veces y empieza, sin red ni invitados. El Truco también la tiene, que antes solo se podía jugar contra otra persona. Para recibirlo, tocar Actualizar Juegos, salir de Runik y volver a abrirlo. No hace falta otra APK de Runik." },
     { fecha: "2026-12-23", titulo: "audio-mix: ambientes, duplicar y escuchar un solo clip",
