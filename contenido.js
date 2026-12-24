@@ -5,6 +5,8 @@
 // todo, el más nuevo primero) y, si cambia cómo se usa, en la sección que corresponda.
 
 var novedades = [
+    { fecha: "2026-12-24", titulo: "Juegos: mandar audios a los otros jugadores",
+      texto: "En todos los juegos de Juegos se puede mandar un audio de hasta 30 segundos, que a los demás de la mesa les suena solo. Para videntes es el botón Audio, al lado de Menú. En modo no vidente es la opción Enviar un audio, después de las cartas: se habla después de la vibración, doble toque lo envía y Atrás lo cancela. Aparece solo si se juega con otra persona y la PC tiene prendidos jsonwss y wsrun 1.7. Los audios quedan en la carpeta juegos/audios, en la PC y en el celular. Todos los celulares tienen que tocar Actualizar Juegos, salir de Runik y volver a abrirlo. No hace falta otra APK si Runik ya carga plugins." },
     { fecha: "2026-12-24", titulo: "Aviso antes de abrir la última aplicación",
       texto: "Desde la pantalla de Runik v1.12.24.1, cuando Runik va a abrir solo la última aplicación avisa antes y espera 3 segundos, con un botón grande para cancelar. Si no se cancela, la actualiza y la abre. En el modo para no videntes lo dice en voz alta, y tocar la pantalla en cualquier lado frena la apertura y deja elegir. Cancelar vale solo por esa vez. No hace falta otra APK de Runik." },
     { fecha: "2026-12-24", titulo: "Número de usuario y ajustes a distancia",
