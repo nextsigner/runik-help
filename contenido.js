@@ -5,6 +5,8 @@
 // todo, el más nuevo primero) y, si cambia cómo se usa, en la sección que corresponda.
 
 var novedades = [
+    { fecha: "2026-12-24", titulo: "Aviso antes de abrir la última aplicación",
+      texto: "Desde la pantalla de Runik v1.12.24.1, cuando Runik va a abrir solo la última aplicación avisa antes y espera 3 segundos, con un botón grande para cancelar. Si no se cancela, la actualiza y la abre. En el modo para no videntes lo dice en voz alta, y tocar la pantalla en cualquier lado frena la apertura y deja elegir. Cancelar vale solo por esa vez. No hace falta otra APK de Runik." },
     { fecha: "2026-12-24", titulo: "Número de usuario y ajustes a distancia",
       texto: "Desde la pantalla de Runik v1.12.24.0 y en Juegos del 24 de diciembre, cada celular tiene un número de usuario de 8 dígitos. La primera vez, Runik pide un nombre o un apodo y se lo avisa, junto con el número, al desarrollador. En cada inicio, Runik y Juegos revisan si hay ajustes para ese usuario, por ejemplo saltear siempre la pantalla de Runik y abrir actualizada la última aplicación. El número se ve en el menú, en Acerca de. No hace falta otra APK de Runik: la pantalla se actualiza sola. En Juegos, tocar Actualizar Juegos." },
     { fecha: "2026-12-23", titulo: "Juegos: asistente al empezar",
@@ -94,7 +96,7 @@ var basico = [
           "Los códigos distinguen mayúsculas y minúsculas.",
           "La lista se descarga del archivo apps.json del repositorio runik. Si no hay internet, se usa la copia que trae la aplicación."] },
     { id: "opciones-inicio", titulo: "Auto cargar y actualización",
-      p: ["Casilla Auto cargar última app: al abrir Runik, abre directamente la última aplicación que usaste.",
+      p: ["Casilla Auto cargar última app: al abrir Runik, abre la última aplicación que usaste. Antes avisa y espera 3 segundos, por si querés cancelar y quedarte en Runik.",
           "La pantalla de Runik se actualiza sola: al encender, si hay una más nueva, la descarga y la abre."] },
     { id: "modo-no-videntes", titulo: "Runik para no videntes",
       p: ["Con el modo para no videntes, Runik muestra el título arriba y hasta siete opciones grandes, de lado a lado de la pantalla.",
