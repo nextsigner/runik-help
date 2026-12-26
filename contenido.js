@@ -5,6 +5,8 @@
 // todo, el más nuevo primero) y, si cambia cómo se usa, en la sección que corresponda.
 
 var novedades = [
+    { fecha: "2026-12-25", titulo: "Los espacios de más en el código ya no molestan",
+      texto: "Desde la pantalla de Runik v1.12.25.0, al escribir el código o la dirección de una aplicación, Runik borra solo los espacios escritos sin querer, como el que muchos teclados agregan al final. Vale para Cargar, Actualizar, Otra ventana y el modo para no videntes. Los códigos de Runik nunca llevan espacios. No hace falta otra APK de Runik: la pantalla se actualiza sola." },
     { fecha: "2026-12-24", titulo: "Para desarrolladores: publicar la APK",
       texto: "El comando deploy_to_release.sh revisa juntas las APK de 64 y de 32 bits, dice qué versión tiene cada una y cuál falta compilar. No cambia nada en la aplicación." },
     { fecha: "2026-12-24", titulo: "La pantalla de Runik, siempre la última",
