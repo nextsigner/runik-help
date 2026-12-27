@@ -5,6 +5,8 @@
 // todo, el más nuevo primero) y, si cambia cómo se usa, en la sección que corresponda.
 
 var novedades = [
+    { fecha: "2026-12-27", titulo: "audio-mix: cambiar el ritmo",
+      texto: "En audio-mix, las opciones de la pista y de cada clip tienen Ritmo, que cambia la velocidad de menos 50 a 50 sin cambiar el tono. 0 es la velocidad normal, 50 es una vez y media y menos 50 es la mitad. El audio sigue empezando en el mismo momento. Necesita runik-audio-record-plugin 1.14.0. No hace falta otra APK de Runik." },
     { fecha: "2026-12-27", titulo: "audio-mix: engranaje de opciones y flechas",
       texto: "En audio-mix, el botón Suena de cada audio ahora es un engranaje chico, del tamaño del candado, que abre las opciones. Con la mitad de opacidad, el audio está callado. Además, el cabezal, el cabezal caliente, la pista o el clip que se va a desplazar con el teclado muestra una flecha a cada costado. Un audio bloqueado no las muestra. Para recibirlo, abrir audio-mix con Actualizar. No hace falta otra APK de Runik." },
     { fecha: "2026-12-27", titulo: "audio-mix: mover el cabezal con las flechas",
