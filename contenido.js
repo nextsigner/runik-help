@@ -5,6 +5,8 @@
 // todo, el más nuevo primero) y, si cambia cómo se usa, en la sección que corresponda.
 
 var novedades = [
+    { fecha: "2026-12-27", titulo: "audio-mix: mover el cabezal con las flechas",
+      texto: "En audio-mix, la tecla Tab cambia qué desplazan las flechas izquierda y derecha, y lo dice en voz alta: el cabezal, el cabezal caliente si está puesto, o el último clip o pista elegido. Valen los mismos pasos: 500 milisegundos, 100 con Shift y 20 con Control. Al elegir otro audio, las flechas vuelven a mover el audio. Para recibirlo, abrir audio-mix con Actualizar. No hace falta otra APK de Runik." },
     { fecha: "2026-12-27", titulo: "audio-mix: candado para no mover un audio",
       texto: "En audio-mix, la pista y cada clip tienen un candado chico arriba a la derecha. Cerrado, ese audio no se puede correr ni arrastrándolo ni con las flechas. Se cambia tocándolo, o con Control B para el audio elegido, y la aplicación dice en voz alta si quedó bloqueado o desbloqueado. Para recibirlo, abrir audio-mix con Actualizar. No hace falta otra APK de Runik." },
     { fecha: "2026-12-27", titulo: "audio-mix: ajuste fino con el teclado",
