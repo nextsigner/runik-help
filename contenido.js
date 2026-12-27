@@ -5,6 +5,8 @@
 // todo, el más nuevo primero) y, si cambia cómo se usa, en la sección que corresponda.
 
 var novedades = [
+    { fecha: "2026-12-27", titulo: "audio-mix: candado para no mover un audio",
+      texto: "En audio-mix, la pista y cada clip tienen un candado chico arriba a la derecha. Cerrado, ese audio no se puede correr ni arrastrándolo ni con las flechas. Se cambia tocándolo, o con Control B para el audio elegido, y la aplicación dice en voz alta si quedó bloqueado o desbloqueado. Para recibirlo, abrir audio-mix con Actualizar. No hace falta otra APK de Runik." },
     { fecha: "2026-12-27", titulo: "audio-mix: ajuste fino con el teclado",
       texto: "En audio-mix, las flechas izquierda y derecha corren el audio elegido 500 milisegundos. Con Shift lo corren 100, y con Control, 20, para ajustarlo con precisión. Antes eran 100 las flechas solas y 500 con Control. Para recibirlo, abrir audio-mix con Actualizar. No hace falta otra APK de Runik." },
     { fecha: "2026-12-25", titulo: "Los espacios de más en el código ya no molestan",
