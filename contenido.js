@@ -6,7 +6,7 @@
 
 var novedades = [
     { fecha: "2026-12-27", titulo: "audio-mix: ajuste fino con el teclado",
-      texto: "En audio-mix, Shift con las flechas izquierda y derecha corre el audio elegido de a 20 milisegundos, para ajustarlo con precisión. Las flechas solas lo siguen corriendo 100 milisegundos, y con Control, 500. Para recibirlo, abrir audio-mix con Actualizar. No hace falta otra APK de Runik." },
+      texto: "En audio-mix, las flechas izquierda y derecha corren el audio elegido 500 milisegundos. Con Shift lo corren 100, y con Control, 20, para ajustarlo con precisión. Antes eran 100 las flechas solas y 500 con Control. Para recibirlo, abrir audio-mix con Actualizar. No hace falta otra APK de Runik." },
     { fecha: "2026-12-25", titulo: "Los espacios de más en el código ya no molestan",
       texto: "Desde la pantalla de Runik v1.12.25.0, al escribir el código o la dirección de una aplicación, Runik borra solo los espacios escritos sin querer, como el que muchos teclados agregan al final. Vale para Cargar, Actualizar, Otra ventana y el modo para no videntes. Los códigos de Runik nunca llevan espacios. No hace falta otra APK de Runik: la pantalla se actualiza sola." },
     { fecha: "2026-12-24", titulo: "Para desarrolladores: publicar la APK",
