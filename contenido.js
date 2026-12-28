@@ -5,6 +5,8 @@
 // todo, el más nuevo primero) y, si cambia cómo se usa, en la sección que corresponda.
 
 var novedades = [
+    { fecha: "2026-12-28", titulo: "Juegos: invitaciones con pregunta y Salir más a mano",
+      texto: "Al abrir Juegos puede aparecer una invitación a jugar, enviada a distancia para ese usuario. Dice quién invita y a qué juego, y se elige Aceptar o No aceptar, en modo vidente y en modo no vidente. Además, en modo no vidente, Salir es ahora la última opción del menú y de todos los juegos: desde la primera opción se llega con un solo gesto de dos dedos hacia la derecha. Dentro de un juego pregunta si querés volver al menú de juegos o cerrar todo. Para videntes, Salir está en el botón Menú de cada juego. No hace falta otra APK de Runik." },
     { fecha: "2026-12-27", titulo: "audio-mix: cambiar el ritmo",
       texto: "En audio-mix, las opciones de la pista y de cada clip tienen Ritmo, que cambia la velocidad de menos 50 a 50 sin cambiar el tono. 0 es la velocidad normal, 50 es una vez y media y menos 50 es la mitad. El audio sigue empezando en el mismo momento. Necesita runik-audio-record-plugin 1.14.0. No hace falta otra APK de Runik." },
     { fecha: "2026-12-27", titulo: "audio-mix: engranaje de opciones y flechas",
@@ -263,7 +265,7 @@ var avanzado = [
       codigo: "[\n    { \"id\": \"ss\", \"nombre\": \"Sistema Solar\", \"url\": \"https://github.com/nextsigner/sistema-solar\" }\n]" },
     { id: "instrucciones", titulo: "instrucciones.json",
       p: ["En cada inicio, Runik y Juegos leen instrucciones.json de la raíz de la rama main del repositorio runik, y aplican lo que haya para el número de usuario de ese celular.",
-          "En runik se puede poner autoLoad, uIdApp, noVidente, escalaTexto y qml, que es código para correr dentro de Main.qml. En juegos, noVidente y qml.",
+          "En runik se puede poner autoLoad, uIdApp, noVidente, escalaTexto y qml, que es código para correr dentro de Main.qml. En juegos, noVidente, invitacion y qml. Una invitacion lleva id, de y enlace, y siempre se pregunta antes de entrar a la mesa.",
           "Si el usuario no está en el archivo, se avisa por Pushover y se le pide el nombre. El archivo es público: conviene usar apodos.",
           "Está explicado en INSTRUCCIONES.md, en el repositorio runik."],
       codigo: "{\n    \"35135112\": {\n        \"nombre\": \"Paula\",\n        \"runik\": { \"autoLoad\": true }\n    }\n}" },
