@@ -5,6 +5,8 @@
 // todo, el más nuevo primero) y, si cambia cómo se usa, en la sección que corresponda.
 
 var novedades = [
+    { fecha: "2026-12-29", titulo: "Judo: las técnicas por cinturón, con dibujos y voz",
+      texto: "Judo es una aplicación nueva, en el repositorio runik-ejemplo. Explica 91 técnicas, saludos, posturas y caídas, separadas por color de cinturón, de blanco a negro. Cada una tiene tres dibujos, kuzushi, tsukuri y kake, y una explicación en voz alta que los va pasando. Se puede escuchar todo o una fase sola, y elegir la voz lenta, normal o rápida. Para usarla, abrir https://github.com/nextsigner/runik-ejemplo con Actualizar. No hace falta otra APK de Runik." },
     { fecha: "2026-12-29", titulo: "Ejemplos en su propio archivo",
       texto: "Desde la pantalla de Runik v1.12.29.1, Runik lee al iniciar tres archivos del repositorio runik: apps.json, con las aplicaciones; ejemplos.json, con los ejemplos y los demos de plugins; e instrucciones.json, con lo que hay para cada usuario. Apps disponibles muestra los ejemplos, los demos y las aplicaciones, cada grupo con su título. En el modo para no videntes, Ejemplos y Demos de plugins están dentro de Aplicaciones. No hace falta otra APK de Runik: la pantalla se actualiza sola." },
     { fecha: "2026-12-29", titulo: "Apps disponibles y el historial al revés",
