@@ -5,6 +5,8 @@
 // todo, el más nuevo primero) y, si cambia cómo se usa, en la sección que corresponda.
 
 var novedades = [
+    { fecha: "2026-12-29", titulo: "Judo: ahora en 3D y en movimiento",
+      texto: "Los dibujos planos de Judo se cambiaron por dos judocas en 3D. Las rodillas y los codos doblan como los de una persona, y las manos quedan agarradas del judogi durante todo el movimiento. Cada fase de las 91 técnicas es una animación que se repite, y los lanzamientos llegan hasta la caída. Un dedo gira la escena y dos dedos la acercan. Ver entera muestra las tres fases seguidas, Lento es la cámara lenta y Girar muestra otro lado. Los puntos con punta marcan el recorrido de la mano, en amarillo, o de la pierna y la caída, en rojo. Para verlo, abrir https://github.com/nextsigner/runik-ejemplo con Actualizar. No hace falta otra APK de Runik." },
     { fecha: "2026-12-29", titulo: "Judo: se corrigió quién va adelante en los dibujos",
       texto: "En los dibujos de Judo, tori, de azul, tapaba siempre a uke, de blanco. Ahora cada brazo, pierna y cuerpo tiene su lugar según la técnica. Cuando tori gira de espaldas, uke queda adelante. En uchi mata, o uchi gari y ko uchi gari la pierna pasa entre las de uke. En el suelo, los brazos que van por debajo se dibujan por debajo. Para verlo, abrir https://github.com/nextsigner/runik-ejemplo con Actualizar. No hace falta otra APK de Runik." },
     { fecha: "2026-12-29", titulo: "Judo: las técnicas por cinturón, con dibujos y voz",
