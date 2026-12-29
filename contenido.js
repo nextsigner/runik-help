@@ -5,6 +5,8 @@
 // todo, el más nuevo primero) y, si cambia cómo se usa, en la sección que corresponda.
 
 var novedades = [
+    { fecha: "2026-12-29", titulo: "TV del mundo: ecualizador",
+      texto: "Mirando un canal hay un botón Sonido, con ajustes ya armados: Normal, Voces claras, Más graves, Cine y Noche. También se puede regular cada banda a gusto, para todos los canales o solo para uno. Usa el ecualizador que trae Android, así que depende de cada equipo. Necesita el plugin runik-video-plugin versión 1.1.0: si hay una anterior, la misma pantalla ofrece actualizarlo, y después hay que cerrar y volver a abrir Runik. Para otras apps, el tipo Reproductor tiene ahora bandas, ecualizador, refuerzoGraves y refuerzoVolumen. No hace falta otra APK de Runik." },
     { fecha: "2026-12-28", titulo: "TV del mundo: canales por internet",
       texto: "TV del mundo (repositorio runik-iptv) es una aplicación para ver canales de televisión de todo el mundo, con las listas públicas de iptv-org. Se eligen por país, idioma o tema, o se buscan por nombre, y se pueden guardar como favoritos. Se cambia de canal con Anterior y Siguiente, o con las flechas del teclado. Es normal que varios canales no anden. Para usarla, abrir https://github.com/nextsigner/runik-iptv con Actualizar. No hace falta otra APK de Runik." },
     { fecha: "2026-12-28", titulo: "Juegos: invitaciones con pregunta y Salir más a mano",
