@@ -5,6 +5,8 @@
 // todo, el más nuevo primero) y, si cambia cómo se usa, en la sección que corresponda.
 
 var novedades = [
+    { fecha: "2026-12-29", titulo: "audio-mix: ubicar un audio con Ctrl + 0 y Ctrl + 1",
+      texto: "En audio-mix, Control 0 lleva el clip o la pista elegida al comienzo, en 0 milisegundos. Control 1 lo lleva a donde está el cabezal caliente o, si no está puesto, al cabezal común. No empieza a sonar ni se mueve el cabezal. Un audio bloqueado no se mueve, y Control Z lo deshace. Para recibirlo, abrir audio-mix con Actualizar. No hace falta otra APK de Runik." },
     { fecha: "2026-12-29", titulo: "Juegos: Ruleta, con la mesa en la tele",
       texto: "Juegos tiene Ruleta, de 2 a 8 jugadores o contra la computadora, con fichas y sin dinero. Es solo para videntes: está en el menú para videntes. Se juega a 10 minutos, 30 minutos o 1 hora. Gana el que tiene más fichas al final, y el que se queda sin fichas queda afuera. Cada uno apuesta desde su celular y la hace girar el que creó la mesa. En la tele conectada como escritorio se ven la rueda, las apuestas de todos y las posiciones. No hace falta otra APK de Runik." },
     { fecha: "2026-12-29", titulo: "Juegos: Burako, con la mesa en la tele",
