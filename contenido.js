@@ -5,6 +5,8 @@
 // todo, el más nuevo primero) y, si cambia cómo se usa, en la sección que corresponda.
 
 var novedades = [
+    { fecha: "2026-12-29", titulo: "Juegos: Burako, con la mesa en la tele",
+      texto: "Juegos tiene Burako, de 2 a 4 jugadores o contra la computadora. Es solo para videntes: está en el menú para videntes. Cada jugador tiene sus fichas en su celular. Si el celular del que creó la mesa está conectado a una tele como escritorio, por ejemplo con Smart Connect en modo PC, puede abrir la Mesa de Burako en la tele: se ven los juegos de todos, el mazo, el pozo y los puntos, y el celular sigue libre para jugar. No hace falta otra APK de Runik." },
     { fecha: "2026-12-29", titulo: "TV del mundo: ecualizador",
       texto: "Mirando un canal hay un botón Sonido, con ajustes ya armados: Normal, Voces claras, Más graves, Cine y Noche. También se puede regular cada banda a gusto, para todos los canales o solo para uno. Usa el ecualizador que trae Android, así que depende de cada equipo. Necesita el plugin runik-video-plugin versión 1.1.0: si hay una anterior, la misma pantalla ofrece actualizarlo, y después hay que cerrar y volver a abrir Runik. Para otras apps, el tipo Reproductor tiene ahora bandas, ecualizador, refuerzoGraves y refuerzoVolumen. No hace falta otra APK de Runik." },
     { fecha: "2026-12-28", titulo: "TV del mundo: canales por internet",
