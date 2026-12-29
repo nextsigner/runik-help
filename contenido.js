@@ -5,6 +5,8 @@
 // todo, el más nuevo primero) y, si cambia cómo se usa, en la sección que corresponda.
 
 var novedades = [
+    { fecha: "2026-12-28", titulo: "TV del mundo: canales por internet",
+      texto: "El repositorio runik-ejemplo ahora es una aplicación para ver canales de televisión de todo el mundo, con las listas públicas de iptv-org. Se eligen por país, idioma o tema, o se buscan por nombre, y se pueden guardar como favoritos. Se cambia de canal con Anterior y Siguiente, o con las flechas del teclado. Es normal que varios canales no anden. Para usarla, abrir https://github.com/nextsigner/runik-ejemplo con Actualizar. No hace falta otra APK de Runik." },
     { fecha: "2026-12-28", titulo: "Juegos: invitaciones con pregunta y Salir más a mano",
       texto: "Al abrir Juegos puede aparecer una invitación a jugar, enviada a distancia para ese usuario. Dice quién invita y a qué juego, y se elige Aceptar o No aceptar, en modo vidente y en modo no vidente. Además, en modo no vidente, Salir es ahora la última opción del menú y de todos los juegos: desde la primera opción se llega con un solo gesto de dos dedos hacia la derecha. Dentro de un juego pregunta si querés volver al menú de juegos o cerrar todo. Para videntes, Salir está en el botón Menú de cada juego. No hace falta otra APK de Runik." },
     { fecha: "2026-12-27", titulo: "audio-mix: cambiar el ritmo",
