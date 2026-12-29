@@ -5,6 +5,8 @@
 // todo, el más nuevo primero) y, si cambia cómo se usa, en la sección que corresponda.
 
 var novedades = [
+    { fecha: "2026-12-29", titulo: "Judo: los cuerpos ya no se atraviesan y se corrigieron los brazos",
+      texto: "En Judo los dos cuerpos ahora son sólidos: troncos, brazos y piernas se apoyan unos en otros en vez de meterse adentro. Las entradas de espaldas tienen el doble de posiciones clave y muestran por dónde va el brazo derecho. En tsurikomi goshi el codo va contra la axila izquierda de uke, con la mano en la solapa. En o goshi el brazo rodea la cintura por debajo de esa axila. En seoi nage e ippon seoi nage entra por debajo del brazo derecho de uke. En o soto gari la pierna pasa por afuera. Varias técnicas se ven ahora desde un ángulo que muestra mejor el agarre. Para verlo, abrir https://github.com/nextsigner/runik-ejemplo con Actualizar. No hace falta otra APK de Runik." },
     { fecha: "2026-12-29", titulo: "Judo: movimientos más finos, loop y giro con el teclado",
       texto: "En Judo el movimiento ya no frena en cada posición. Se calculan 60 posturas por segundo y cada parte del cuerpo se mueve a su propio tiempo: los pies dan los pasos de a uno, uke se resiste antes de perder el equilibrio y, al caer, primero golpea el cuerpo y después bajan las piernas. Loop, o Ctrl y L, repite la técnica entera de corrido, sin voz. Los botones Girar, o Ctrl y las flechas a los costados, giran la vista, y siguen girando mientras se los deja apretados. Lento es ahora un cuarto de la velocidad. Para verlo, abrir https://github.com/nextsigner/runik-ejemplo con Actualizar. No hace falta otra APK de Runik." },
     { fecha: "2026-12-29", titulo: "Judo: ahora en 3D y en movimiento",
