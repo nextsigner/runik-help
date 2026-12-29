@@ -5,6 +5,8 @@
 // todo, el más nuevo primero) y, si cambia cómo se usa, en la sección que corresponda.
 
 var novedades = [
+    { fecha: "2026-12-29", titulo: "Ejemplos en su propio archivo",
+      texto: "Desde la pantalla de Runik v1.12.29.1, Runik lee al iniciar tres archivos del repositorio runik: apps.json, con las aplicaciones; ejemplos.json, con los ejemplos y los demos de plugins; e instrucciones.json, con lo que hay para cada usuario. Apps disponibles muestra los ejemplos, los demos y las aplicaciones, cada grupo con su título. En el modo para no videntes, Ejemplos y Demos de plugins están dentro de Aplicaciones. No hace falta otra APK de Runik: la pantalla se actualiza sola." },
     { fecha: "2026-12-29", titulo: "Apps disponibles y el historial al revés",
       texto: "Desde la pantalla de Runik v1.12.29.0 hay un botón Apps disponibles, también en el menú. Muestra una lista con Juegos, IM1, TV del mundo, FlowCam, los demos de los plugins y más. Al tocar una, si no está en el teléfono se descarga y se abre; si ya está, pregunta si querés Cargar o Actualizar. En el modo para no videntes están en Aplicaciones, y los demos en Demos de plugins. Además, el Historial muestra primero lo último que usaste, también cuando se abre con Cargar o desde un ícono. No hace falta otra APK de Runik: la pantalla se actualiza sola." },
     { fecha: "2026-12-29", titulo: "audio-mix: ubicar un audio con Ctrl + 0 y Ctrl + 1",
@@ -128,7 +130,7 @@ var basico = [
           "Demos de plugins: demo-fluidsynth, demo-grabador, demo-acm, demo-conexion, demo-stream, demo-video, demo-vision y demo-wabot.",
           "El botón Apps disponibles muestra todas y las abre sin escribir nada.",
           "Los códigos distinguen mayúsculas y minúsculas.",
-          "La lista se descarga del archivo apps.json del repositorio runik. Si no hay internet, se usa la copia que trae la aplicación."] },
+          "La lista se descarga de los archivos apps.json y ejemplos.json del repositorio runik. Si no hay internet, se usa la copia que trae la aplicación."] },
     { id: "opciones-inicio", titulo: "Auto cargar y actualización",
       p: ["Casilla Auto cargar última app: al abrir Runik, abre la última aplicación que usaste. Antes avisa y espera 3 segundos, por si querés cancelar y quedarte en Runik.",
           "La pantalla de Runik se actualiza sola: al encender, si hay una más nueva, la descarga y la abre. Sin internet, usa la última que descargó."] },
@@ -272,10 +274,10 @@ var avanzado = [
       p: ["import swe da el tipo Swe, con la biblioteca Swiss Ephemeris compilada en C++ dentro de Runik.",
           "Calcula posiciones de planetas con getBodiePosJson, casas con getHousesPos, retornos solares, fases y eventos lunares, y aspectos.",
           "Lo usan zoolandv2, zoolar, zoolv6 y el sistema solar en modo astrología. Los archivos de efemérides van en los assets de la APK."] },
-    { id: "apps-json", titulo: "apps.json",
-      p: ["La lista de códigos está en apps.json, en la raíz de la rama main del repositorio runik. Cada app tiene id, nombre y url. Puede llevar también descripcion y grupo, que la muestra al final de la lista bajo ese título.",
-          "Al iniciar, Runik lo descarga. Si no puede, usa el apps.json que va en el qrc de la APK.",
-          "Para agregar una aplicación, se suma una línea en los dos: el del repositorio funciona enseguida y el de la APK en la próxima compilación."],
+    { id: "apps-json", titulo: "apps.json y ejemplos.json",
+      p: ["apps.json tiene las aplicaciones y ejemplos.json los ejemplos y los demos de plugins. Los dos están en la raíz de la rama main del repositorio runik y tienen el mismo formato. Cada app tiene id, nombre y url. Puede llevar también descripcion y, en ejemplos.json, grupo, que es el título bajo el que aparece.",
+          "Al iniciar, Runik los descarga. Si no puede, usa los que van en el qrc de la APK. ejemplos.json va en el qrc desde la v1.12.29.1.",
+          "Para agregar una aplicación, se suma una línea en el archivo que corresponda: funciona enseguida, y queda en la APK en la próxima compilación."],
       codigo: "[\n    { \"id\": \"ss\", \"nombre\": \"Sistema Solar\", \"url\": \"https://github.com/nextsigner/sistema-solar\" }\n]" },
     { id: "instrucciones", titulo: "instrucciones.json",
       p: ["En cada inicio, Runik y Juegos leen instrucciones.json de la raíz de la rama main del repositorio runik, y aplican lo que haya para el número de usuario de ese celular.",
