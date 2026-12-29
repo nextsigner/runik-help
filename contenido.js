@@ -5,6 +5,8 @@
 // todo, el más nuevo primero) y, si cambia cómo se usa, en la sección que corresponda.
 
 var novedades = [
+    { fecha: "2026-12-29", titulo: "Juegos: Ruleta, con la mesa en la tele",
+      texto: "Juegos tiene Ruleta, de 2 a 8 jugadores o contra la computadora, con fichas y sin dinero. Es solo para videntes: está en el menú para videntes. Se juega a 10 minutos, 30 minutos o 1 hora. Gana el que tiene más fichas al final, y el que se queda sin fichas queda afuera. Cada uno apuesta desde su celular y la hace girar el que creó la mesa. En la tele conectada como escritorio se ven la rueda, las apuestas de todos y las posiciones. No hace falta otra APK de Runik." },
     { fecha: "2026-12-29", titulo: "Juegos: Burako, con la mesa en la tele",
       texto: "Juegos tiene Burako, de 2 a 4 jugadores o contra la computadora. Es solo para videntes: está en el menú para videntes. Cada jugador tiene sus fichas en su celular. Si el celular del que creó la mesa está conectado a una tele como escritorio, por ejemplo con Smart Connect en modo PC, puede abrir la Mesa de Burako en la tele: se ven los juegos de todos, el mazo, el pozo y los puntos, y el celular sigue libre para jugar. No hace falta otra APK de Runik." },
     { fecha: "2026-12-29", titulo: "TV del mundo: ecualizador",
