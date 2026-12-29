@@ -5,6 +5,8 @@
 // todo, el más nuevo primero) y, si cambia cómo se usa, en la sección que corresponda.
 
 var novedades = [
+    { fecha: "2026-12-29", titulo: "Judo: movimientos más finos, loop y giro con el teclado",
+      texto: "En Judo el movimiento ya no frena en cada posición. Se calculan 60 posturas por segundo y cada parte del cuerpo se mueve a su propio tiempo: los pies dan los pasos de a uno, uke se resiste antes de perder el equilibrio y, al caer, primero golpea el cuerpo y después bajan las piernas. Loop, o Ctrl y L, repite la técnica entera de corrido, sin voz. Los botones Girar, o Ctrl y las flechas a los costados, giran la vista, y siguen girando mientras se los deja apretados. Lento es ahora un cuarto de la velocidad. Para verlo, abrir https://github.com/nextsigner/runik-ejemplo con Actualizar. No hace falta otra APK de Runik." },
     { fecha: "2026-12-29", titulo: "Judo: ahora en 3D y en movimiento",
       texto: "Los dibujos planos de Judo se cambiaron por dos judocas en 3D. Las rodillas y los codos doblan como los de una persona, y las manos quedan agarradas del judogi durante todo el movimiento. Cada fase de las 91 técnicas es una animación que se repite, y los lanzamientos llegan hasta la caída. Un dedo gira la escena y dos dedos la acercan. Ver entera muestra las tres fases seguidas, Lento es la cámara lenta y Girar muestra otro lado. Los puntos con punta marcan el recorrido de la mano, en amarillo, o de la pierna y la caída, en rojo. Para verlo, abrir https://github.com/nextsigner/runik-ejemplo con Actualizar. No hace falta otra APK de Runik." },
     { fecha: "2026-12-29", titulo: "Judo: se corrigió quién va adelante en los dibujos",
