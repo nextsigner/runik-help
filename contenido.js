@@ -5,6 +5,8 @@
 // todo, el más nuevo primero) y, si cambia cómo se usa, en la sección que corresponda.
 
 var novedades = [
+    { fecha: "2026-12-29", titulo: "Judo: se corrigió quién va adelante en los dibujos",
+      texto: "En los dibujos de Judo, tori, de azul, tapaba siempre a uke, de blanco. Ahora cada brazo, pierna y cuerpo tiene su lugar según la técnica. Cuando tori gira de espaldas, uke queda adelante. En uchi mata, o uchi gari y ko uchi gari la pierna pasa entre las de uke. En el suelo, los brazos que van por debajo se dibujan por debajo. Para verlo, abrir https://github.com/nextsigner/runik-ejemplo con Actualizar. No hace falta otra APK de Runik." },
     { fecha: "2026-12-29", titulo: "Judo: las técnicas por cinturón, con dibujos y voz",
       texto: "Judo es una aplicación nueva, en el repositorio runik-ejemplo. Explica 91 técnicas, saludos, posturas y caídas, separadas por color de cinturón, de blanco a negro. Cada una tiene tres dibujos, kuzushi, tsukuri y kake, y una explicación en voz alta que los va pasando. Se puede escuchar todo o una fase sola, y elegir la voz lenta, normal o rápida. Para usarla, abrir https://github.com/nextsigner/runik-ejemplo con Actualizar. No hace falta otra APK de Runik." },
     { fecha: "2026-12-29", titulo: "Ejemplos en su propio archivo",
