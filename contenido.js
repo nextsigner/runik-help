@@ -5,6 +5,8 @@
 // todo, el más nuevo primero) y, si cambia cómo se usa, en la sección que corresponda.
 
 var novedades = [
+    { fecha: "2026-12-30", titulo: "Buscar actualizaciones de Runik, en el menú y con F5",
+      texto: "El primer ítem del menú de Runik ahora está siempre y comprueba en el momento si hay una versión nueva. También se puede apretar F5 en la pantalla de Runik. Si la hay, la descarga y la instala; si no, dice que Runik está actualizado. En el modo para no videntes está en Más opciones. No hace falta instalar otra APK: alcanza con cerrar Runik y volver a abrirlo." },
     { fecha: "2026-12-30", titulo: "Runik v1.12.30.2: WhatsApp pasa a ser solo un plugin",
       texto: "wabot, el puente con WhatsApp, ya no viene dentro de la APK de Runik: está en runik-wabot-plugin, que se descarga aparte. Las aplicaciones que arrancaban libwabot.so tienen que cargar el plugin. Con la misma carpeta de datos no hay que volver a vincular." },
     { fecha: "2026-12-30", titulo: "Zoolink traza en el mapa el aspecto que relata",
