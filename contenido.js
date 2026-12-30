@@ -5,6 +5,8 @@
 // todo, el más nuevo primero) y, si cambia cómo se usa, en la sección que corresponda.
 
 var novedades = [
+    { fecha: "2026-12-30", titulo: "Zoolink: casas natales por dentro",
+      texto: "En Zoolink las casas de adentro ahora son las natales de la carta, con el Ascendente natal a la izquierda, y las de afuera son las del momento. La voz dice por qué casa natal pasa cada cuerpo en tránsito. En el perfil, cada carta puede llevar el lugar actual de la persona, para las casas de afuera." },
     { fecha: "2026-12-30", titulo: "Zoolink: elegir fecha y mapas para el video, y espera entre relatos",
       texto: "En Zoolink, Ctrl+G ahora pregunta antes de grabar: la fecha y hora actual u otra, y qué mapas del perfil se repasan. En la configuración se elige cuántos segundos espera la voz entre la descripción de un cuerpo y otro. El mapa se ve un 10 por ciento más chico, para que TikTok y YouTube no lo tapen." },
     { fecha: "2026-12-30", titulo: "Zoolink: carta natal adentro, tránsitos afuera, pausa y videos",
