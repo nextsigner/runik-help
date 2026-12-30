@@ -5,6 +5,8 @@
 // todo, el más nuevo primero) y, si cambia cómo se usa, en la sección que corresponda.
 
 var novedades = [
+    { fecha: "2026-12-29", titulo: "Judo: presentación y cierre en los videos",
+      texto: "Los videos que graba Judo con Ctrl+G ahora empiezan con tres pantallas de letras blancas sobre fondo negro: el autor, Técnica de Judo, y el cinturón con el nombre de la técnica. El cierre dura 7 segundos y al pie dice Buenos Aires Argentina 2027. Para tenerlo, abrir judo con Actualizar. No hace falta otra APK de Runik ni volver a compilar el plugin." },
     { fecha: "2026-12-29", titulo: "Judo: escribir judo y grabar videos con Ctrl+G",
       texto: "Judo ya está en la lista de aplicaciones: alcanza con escribir judo, en minúsculas, en la pantalla principal y tocar Actualizar. Además, con una técnica abierta y el celular en vertical, Ctrl+G graba un video en la carpeta Descargas, con el nombre de la técnica. La voz explica kuzushi, tsukuri y kake a velocidad normal, después se ve la técnica entera en cámara lenta mientras la cámara gira, y termina con un cierre. Android pide permiso para grabar la pantalla cada vez. Ctrl+G o Escape cancelan. En horizontal no graba y lo avisa. La grabación necesita la versión 1.1.0 de runik-stream-plugin, compilada. No hace falta otra APK de Runik." },
     { fecha: "2026-12-29", titulo: "runik-stream-plugin 1.1.0: graba la pantalla en un video",
