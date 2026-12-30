@@ -5,6 +5,8 @@
 // todo, el más nuevo primero) y, si cambia cómo se usa, en la sección que corresponda.
 
 var novedades = [
+    { fecha: "2026-12-30", titulo: "Runik v1.12.30.2: WhatsApp pasa a ser solo un plugin",
+      texto: "wabot, el puente con WhatsApp, ya no viene dentro de la APK de Runik: está en runik-wabot-plugin, que se descarga aparte. Las aplicaciones que arrancaban libwabot.so tienen que cargar el plugin. Con la misma carpeta de datos no hay que volver a vincular." },
     { fecha: "2026-12-30", titulo: "Zoolink traza en el mapa el aspecto que relata",
       texto: "Cuando la voz de Zoolink nombra un aspecto, una línea une en el mapa al cuerpo en tránsito con el natal. Conjunción azul, oposición roja, trígono verde y cuadratura naranja. También se ve en los videos." },
     { fecha: "2026-12-30", titulo: "Runik v1.12.30.1: ventana con lugar y tamaño en un escritorio",
@@ -308,13 +310,13 @@ var avanzado = [
           "Propiedades: puerto, carpeta con los archivos y manejador, una función que responde las peticiones. direcciones dice las urls para abrir desde otro equipo.",
           "Se abre desde cualquier navegador de la red con http://IP-del-celular:8080."] },
     { id: "wabot", titulo: "WhatsApp: wabot",
-      p: ["wabot es un programa que viene dentro de la APK como libwabot.so. Conecta las aplicaciones con WhatsApp como dispositivo vinculado.",
-          "Se arranca con UnikQProcess, de import unik.UnikQProcess 1.0, pasándole la carpeta de datos con -datos.",
+      p: ["wabot es un programa que viene en runik-wabot-plugin. Desde la v1.12.30.2 ya no está dentro de la APK. Conecta las aplicaciones con WhatsApp como dispositivo vinculado.",
+          "Se arranca con el tipo Wabot, de import runik.Wabot, después de cargar el plugin: iniciar recibe la carpeta del plugin y la carpeta de datos.",
           "La aplicación le habla por HTTP en http://127.0.0.1:8081: estado, código QR, grupos, enviar mensajes, encuestas, borrar mensajes, eventos y fotos de perfil.",
-          "Con ocultar en true, la encuesta no muestra en WhatsApp quién votó cada opción, pero la aplicación recibe los votos con su nombre. Necesita Runik v1.12.19.3 o más nuevo, que trae wabot 1.4.",
+          "Con ocultar en true, la encuesta no muestra en WhatsApp quién votó cada opción, pero la aplicación recibe los votos con su nombre. Necesita wabot 1.4, el que trae el plugin.",
           "Conviene usar un número aparte, solo para el bot, porque no es la API oficial de WhatsApp.",
           "Lo usa turf para las apuestas y el juego de preguntas."],
-      codigo: "import unik.UnikQProcess 1.0\n\nUnikQProcess { id: proceso }\n\nfunction arrancar() {\n    let exe = unik.getPath(1) + \"/libwabot.so\"\n    let datos = unik.getPath(4) + \"/wabot\"\n    proceso.iniciar(exe, [\"-datos\", datos])\n}" },
+      codigo: "property var bot: null\n\nfunction arrancar() {\n    if (!plugins.cargar(\"runik-wabot-plugin\")) {\n        plugins.instalar(\"runik-wabot-plugin\")   // avisa con la señal plugins.instalado\n        return\n    }\n    bot = Qt.createQmlObject(\"import runik.Wabot; Wabot { }\", app)\n    bot.iniciar(plugins.carpeta(\"runik-wabot-plugin\"), unik.getPath(4) + \"/wabot\")\n}" },
     { id: "swe", titulo: "Swiss Ephemeris: Swe",
       p: ["Está en runik-swe-plugin, que da el tipo Swe, de import runik.Swe. Toda aplicación con cálculos astronómicos o astrológicos tiene que cargar ese plugin.",
           "Hasta la v1.12.29.1 venía dentro de la APK, con import swe. Desde la v1.12.30.0 ya no está. Las funciones son las mismas.",
