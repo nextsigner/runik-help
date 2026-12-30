@@ -5,6 +5,8 @@
 // todo, el más nuevo primero) y, si cambia cómo se usa, en la sección que corresponda.
 
 var novedades = [
+    { fecha: "2026-12-30", titulo: "Zoolink traza en el mapa el aspecto que relata",
+      texto: "Cuando la voz de Zoolink nombra un aspecto, una línea une en el mapa al cuerpo en tránsito con el natal. Conjunción azul, oposición roja, trígono verde y cuadratura naranja. También se ve en los videos." },
     { fecha: "2026-12-30", titulo: "Runik v1.12.30.1: ventana con lugar y tamaño en un escritorio",
       texto: "En un escritorio de Android, como el de Smart Connect en la TV, una aplicación puede abrir otra ventana de Runik en un lugar y con un tamaño dados: instancias.abrirEnArea. instancias.pantallaActual dice en qué pantalla está la ventana y si es un escritorio. Lo usa Zoolink con Ctrl+P, para poner una ventana vertical a la izquierda." },
     { fecha: "2026-12-30", titulo: "runik-stream-plugin 1.2.0: graba solo la ventana de la aplicación",
