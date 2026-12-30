@@ -5,6 +5,8 @@
 // todo, el más nuevo primero) y, si cambia cómo se usa, en la sección que corresponda.
 
 var novedades = [
+    { fecha: "2026-12-30", titulo: "Zoolink informa con la voz los tránsitos a tu carta",
+      texto: "Zoolink carga el perfil del usuario de Runik, con sus cartas natales, y en cada revisión dice con la voz las conjunciones, oposiciones, trígonos y cuadraturas de los tránsitos con esas cartas. Arriba a la derecha hay un botón de configuración: elegir qué mapas se informan, vigilia (la voz repite sin parar las posiciones de todos los cuerpos), aviso por Pushover, usar el lugar de la carta, cada cuántos minutos revisa y el orbe." },
     { fecha: "2026-12-30", titulo: "Nueva aplicación Zoolink: el rectángulo zodiacal",
       texto: "Zoolink muestra el mapa astrológico de este momento en Buenos Aires, y lo actualiza cada 4 minutos. En lugar de una rueda es un rectángulo que ocupa la pantalla vertical, con los signos en colores por el borde, las casas y los 20 cuerpos de Zool. Al tocar un cuerpo se ve su posición y su casa. Para probarla, escribir https://github.com/nextsigner/zoolink en Runik y tocar Actualizar." },
     { fecha: "2026-12-30", titulo: "Swiss Ephemeris pasa a ser un plugin: runik-swe-plugin",
