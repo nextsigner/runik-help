@@ -5,6 +5,8 @@
 // todo, el más nuevo primero) y, si cambia cómo se usa, en la sección que corresponda.
 
 var novedades = [
+    { fecha: "2026-12-30", titulo: "Nueva aplicación Zoolink: el rectángulo zodiacal",
+      texto: "Zoolink muestra el mapa astrológico de este momento en Buenos Aires, y lo actualiza cada 4 minutos. En lugar de una rueda es un rectángulo que ocupa la pantalla vertical, con los signos en colores por el borde, las casas y los 20 cuerpos de Zool. Al tocar un cuerpo se ve su posición y su casa. Para probarla, escribir https://github.com/nextsigner/zoolink en Runik y tocar Actualizar." },
     { fecha: "2026-12-30", titulo: "Swiss Ephemeris pasa a ser un plugin: runik-swe-plugin",
       texto: "Los cálculos astronómicos y astrológicos ya no vienen dentro de la APK de Runik: desde la v1.12.30.0 están en runik-swe-plugin. Zool v6 y Zool 3D lo descargan solos la primera vez, así que ese día hace falta internet. Las aplicaciones que usaban import swe tienen que cargar el plugin; las funciones son las mismas. Para probarlo, escribir demo-swe en Runik y tocar Actualizar." },
     { fecha: "2026-12-29", titulo: "Judo: más tomas en los videos",
@@ -302,7 +304,7 @@ var avanzado = [
           "Hasta la v1.12.29.1 venía dentro de la APK, con import swe. Desde la v1.12.30.0 ya no está. Las funciones son las mismas.",
           "Lo más simple es copiar a la aplicación el archivo CargadorSwe.qml de ese repositorio: carga el plugin, lo descarga si falta y avisa con la señal listo.",
           "Calcula posiciones de planetas con getBodiePosJson, casas con getHousesPos, retornos solares, fases y eventos lunares, y aspectos.",
-          "Lo usan zoolar y zoolv6. Los archivos de efemérides vienen con el plugin y cubren los años 1200 a 2399."],
+          "Lo usan zoolar, zoolv6 y zoolink. Los archivos de efemérides vienen con el plugin y cubren los años 1200 a 2399."],
       codigo: "CargadorSwe {\n    id: cargador\n    onListo: {\n        let sol = JSON.parse(swe.getBodiePosJson(0, 1975, 6, 20, 23, 4, -3, -69.61, -35.47, 1400))\n        console.log(sol.gdec, sol.is)\n    }\n    onFallo: function (error) { console.log(error) }\n}\nComponent.onCompleted: cargador.cargar()" },
     { id: "apps-json", titulo: "apps.json y ejemplos.json",
       p: ["apps.json tiene las aplicaciones y ejemplos.json los ejemplos y los demos de plugins. Los dos están en la raíz de la rama main del repositorio runik y tienen el mismo formato. Cada app tiene id, nombre y url. Puede llevar también descripcion y, en ejemplos.json, grupo, que es el título bajo el que aparece.",
