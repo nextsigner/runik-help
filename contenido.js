@@ -5,6 +5,10 @@
 // todo, el más nuevo primero) y, si cambia cómo se usa, en la sección que corresponda.
 
 var novedades = [
+    { fecha: "2026-12-30", titulo: "Zoolink actualiza solo el plugin para grabar",
+      texto: "Si el plugin para grabar que hay en el equipo es viejo, Zoolink ahora lo actualiza solo al apretar Ctrl+G. Antes mostraba un aviso chico y no grababa. Si hace falta reiniciar Runik, ofrece un botón y vuelve a abrir Zoolink. Los avisos importantes se ven en letra grande, los dice la voz y quedan en la pantalla hasta que se cierran." },
+    { fecha: "2026-12-30", titulo: "La pantalla de Runik muestra qué APK está instalada y cuál es la última",
+      texto: "Abajo de la pantalla principal, desde la pantalla v1.12.30.5, se ven por separado la APK de Runik instalada, la última APK publicada y la versión de la pantalla, runik-start, que se actualiza sola. Lo mismo dicen F5 y Acerca de. Antes se podían confundir." },
     { fecha: "2026-12-30", titulo: "Runik se maneja con el teclado y avisa si una aplicación tiene cambios",
       texto: "En la pantalla de Runik v1.12.30.4, Tab pasa de un componente al otro, Shift+Tab vuelve y Enter elige. Escape sale del campo de texto y, si no se está escribiendo, pregunta si querés cerrar Runik. Al entrar al campo se selecciona todo el texto. Cuando la aplicación escrita no está en el equipo, el botón dice Descargar y Enter la baja sin preguntar. Cuando ya está, Runik dice si es la última versión y, si hay una nueva, cuáles son los cambios. Abajo de la pantalla se ve la versión de la pantalla de Runik." },
     { fecha: "2026-12-30", titulo: "Buscar actualizaciones de Runik, en el menú y con F5",
