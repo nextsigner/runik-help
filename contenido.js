@@ -5,6 +5,8 @@
 // todo, el más nuevo primero) y, si cambia cómo se usa, en la sección que corresponda.
 
 var novedades = [
+    { fecha: "2026-12-29", titulo: "Judo ya tiene su propio repositorio",
+      texto: "La aplicación de Judo ahora está en https://github.com/nextsigner/judo. Para usarla, escribir esa dirección en Runik y tocar Actualizar. Por ahora también sigue en runik-ejemplo, donde se prueban los cambios. No hace falta otra APK de Runik." },
     { fecha: "2026-12-29", titulo: "Judo: esferas en los puntos de contacto y judogis nuevos",
       texto: "En Judo unas esferas rojas translúcidas marcan dónde hay que tocar, apoyar, empujar o hacer palanca. La más grande, que late, es el punto de palanca, por ejemplo la cadera en tsurikomi goshi o el codo en una palanca. Se encienden con el contacto y se apagan cuando los cuerpos se separan. Tori va siempre de blanco con cinturón negro y uke de azul con cinturón naranja. El eri, el cuello de la chaqueta, es rojo y grueso, para que se vea el agarre. Las mangas y el pantalón son más cortos y dejan ver las muñecas y los tobillos. En los lanzamientos de cadera, uke rueda apoyado sobre la cadera de tori. Para verlo, abrir https://github.com/nextsigner/runik-ejemplo con Actualizar. No hace falta otra APK de Runik." },
     { fecha: "2026-12-29", titulo: "Judo: los cuerpos ya no se atraviesan y se corrigieron los brazos",
