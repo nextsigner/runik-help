@@ -5,6 +5,8 @@
 // todo, el más nuevo primero) y, si cambia cómo se usa, en la sección que corresponda.
 
 var novedades = [
+    { fecha: "2026-12-30", titulo: "Zoolink: elegir fecha y mapas para el video, y espera entre relatos",
+      texto: "En Zoolink, Ctrl+G ahora pregunta antes de grabar: la fecha y hora actual u otra, y qué mapas del perfil se repasan. En la configuración se elige cuántos segundos espera la voz entre la descripción de un cuerpo y otro. El mapa se ve un 10 por ciento más chico, para que TikTok y YouTube no lo tapen." },
     { fecha: "2026-12-30", titulo: "Zoolink: carta natal adentro, tránsitos afuera, pausa y videos",
       texto: "En Zoolink, adentro del rectángulo se ven los cuerpos de una carta del perfil y afuera los que están en tránsito. Al tocar el mundo los relatos se ponen en pausa, y el mundo se ve a media luz, o siguen. Con Ctrl+G se graba un video en Descargas con el repaso de las cartas activadas, como en Judo." },
     { fecha: "2026-12-30", titulo: "Zoolink informa con la voz los tránsitos a tu carta",
