@@ -5,6 +5,12 @@
 // todo, el más nuevo primero) y, si cambia cómo se usa, en la sección que corresponda.
 
 var novedades = [
+    { fecha: "2026-12-30", titulo: "Runik v1.12.30.1: ventana con lugar y tamaño en un escritorio",
+      texto: "En un escritorio de Android, como el de Smart Connect en la TV, una aplicación puede abrir otra ventana de Runik en un lugar y con un tamaño dados: instancias.abrirEnArea. instancias.pantallaActual dice en qué pantalla está la ventana y si es un escritorio. Lo usa Zoolink con Ctrl+P, para poner una ventana vertical a la izquierda." },
+    { fecha: "2026-12-30", titulo: "runik-stream-plugin 1.2.0: graba solo la ventana de la aplicación",
+      texto: "Grabacion tiene una función nueva, iniciarVentana, que graba solo la aplicación y no la pantalla del celular. No pide permiso y sirve cuando Runik está en la TV." },
+    { fecha: "2026-12-30", titulo: "Zoolink: esquinas redondeadas y teclas nuevas",
+      texto: "En Zoolink el rectángulo tiene las esquinas redondeadas. Ctrl+S cambia por dónde sale la voz, por ejemplo el celular, un parlante Bluetooth o la TV. Ctrl+P, en un escritorio, pone la ventana en vertical a la izquierda, y ahí Ctrl+G graba solo esa ventana." },
     { fecha: "2026-12-30", titulo: "Zoolink: casas natales por dentro",
       texto: "En Zoolink las casas de adentro ahora son las natales de la carta, con el Ascendente natal a la izquierda, y las de afuera son las del momento. La voz dice por qué casa natal pasa cada cuerpo en tránsito. En el perfil, cada carta puede llevar el lugar actual de la persona, para las casas de afuera." },
     { fecha: "2026-12-30", titulo: "Zoolink: elegir fecha y mapas para el video, y espera entre relatos",
