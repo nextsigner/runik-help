@@ -5,6 +5,8 @@
 // todo, el más nuevo primero) y, si cambia cómo se usa, en la sección que corresponda.
 
 var novedades = [
+    { fecha: "2026-12-30", titulo: "Zoolink: carta natal adentro, tránsitos afuera, pausa y videos",
+      texto: "En Zoolink, adentro del rectángulo se ven los cuerpos de una carta del perfil y afuera los que están en tránsito. Al tocar el mundo los relatos se ponen en pausa, y el mundo se ve a media luz, o siguen. Con Ctrl+G se graba un video en Descargas con el repaso de las cartas activadas, como en Judo." },
     { fecha: "2026-12-30", titulo: "Zoolink informa con la voz los tránsitos a tu carta",
       texto: "Zoolink carga el perfil del usuario de Runik, con sus cartas natales, y en cada revisión dice con la voz las conjunciones, oposiciones, trígonos y cuadraturas de los tránsitos con esas cartas. Arriba a la derecha hay un botón de configuración: elegir qué mapas se informan, vigilia (la voz repite sin parar las posiciones de todos los cuerpos), aviso por Pushover, usar el lugar de la carta, cada cuántos minutos revisa y el orbe." },
     { fecha: "2026-12-30", titulo: "Nueva aplicación Zoolink: el rectángulo zodiacal",
