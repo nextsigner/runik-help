@@ -5,6 +5,8 @@
 // todo, el más nuevo primero) y, si cambia cómo se usa, en la sección que corresponda.
 
 var novedades = [
+    { fecha: "2026-12-30", titulo: "Swiss Ephemeris pasa a ser un plugin: runik-swe-plugin",
+      texto: "Los cálculos astronómicos y astrológicos ya no vienen dentro de la APK de Runik: desde la v1.12.30.0 están en runik-swe-plugin. Zool v6 y Zool 3D lo descargan solos la primera vez, así que ese día hace falta internet. Las aplicaciones que usaban import swe tienen que cargar el plugin; las funciones son las mismas. Para probarlo, escribir demo-swe en Runik y tocar Actualizar." },
     { fecha: "2026-12-29", titulo: "Judo: más tomas en los videos",
       texto: "Los videos de Judo muestran la técnica entera tres veces después de la explicación: en cámara lenta girando, otra vez lenta girando más rápido y desde arriba, y por último a velocidad normal. Antes de cada una la voz dice Volvemos a mostrar. La escena se ve un 25 por ciento más grande. Cada video dura unos dos minutos. Para tenerlo, apretar F5 en Judo o abrir judo con Actualizar. No hace falta otra APK de Runik." },
     { fecha: "2026-12-29", titulo: "F5 actualiza la aplicación, empezando por Judo",
@@ -151,7 +153,7 @@ var basico = [
     { id: "codigos", titulo: "Códigos de aplicaciones",
       p: ["En lugar de la dirección completa se puede escribir un código corto.",
           "juegos: Juegos. im1: IM1. iptv: TV del mundo. flowcam: FlowCam. ss: Sistema Solar. Movete: Movete, con M mayúscula. aristoteles: Aristóteles. hegel: Hegel. lldm: La Lechuza de Minerva.",
-          "Demos de plugins: demo-fluidsynth, demo-grabador, demo-acm, demo-conexion, demo-stream, demo-video, demo-vision y demo-wabot.",
+          "Demos de plugins: demo-fluidsynth, demo-grabador, demo-acm, demo-conexion, demo-stream, demo-swe, demo-video, demo-vision y demo-wabot.",
           "El botón Apps disponibles muestra todas y las abre sin escribir nada.",
           "Los códigos distinguen mayúsculas y minúsculas.",
           "La lista se descarga de los archivos apps.json y ejemplos.json del repositorio runik. Si no hay internet, se usa la copia que trae la aplicación."] },
@@ -296,9 +298,12 @@ var avanzado = [
           "Lo usa turf para las apuestas y el juego de preguntas."],
       codigo: "import unik.UnikQProcess 1.0\n\nUnikQProcess { id: proceso }\n\nfunction arrancar() {\n    let exe = unik.getPath(1) + \"/libwabot.so\"\n    let datos = unik.getPath(4) + \"/wabot\"\n    proceso.iniciar(exe, [\"-datos\", datos])\n}" },
     { id: "swe", titulo: "Swiss Ephemeris: Swe",
-      p: ["import swe da el tipo Swe, con la biblioteca Swiss Ephemeris compilada en C++ dentro de Runik.",
+      p: ["Está en runik-swe-plugin, que da el tipo Swe, de import runik.Swe. Toda aplicación con cálculos astronómicos o astrológicos tiene que cargar ese plugin.",
+          "Hasta la v1.12.29.1 venía dentro de la APK, con import swe. Desde la v1.12.30.0 ya no está. Las funciones son las mismas.",
+          "Lo más simple es copiar a la aplicación el archivo CargadorSwe.qml de ese repositorio: carga el plugin, lo descarga si falta y avisa con la señal listo.",
           "Calcula posiciones de planetas con getBodiePosJson, casas con getHousesPos, retornos solares, fases y eventos lunares, y aspectos.",
-          "Lo usan zoolandv2, zoolar, zoolv6 y el sistema solar en modo astrología. Los archivos de efemérides van en los assets de la APK."] },
+          "Lo usan zoolar y zoolv6. Los archivos de efemérides vienen con el plugin y cubren los años 1200 a 2399."],
+      codigo: "CargadorSwe {\n    id: cargador\n    onListo: {\n        let sol = JSON.parse(swe.getBodiePosJson(0, 1975, 6, 20, 23, 4, -3, -69.61, -35.47, 1400))\n        console.log(sol.gdec, sol.is)\n    }\n    onFallo: function (error) { console.log(error) }\n}\nComponent.onCompleted: cargador.cargar()" },
     { id: "apps-json", titulo: "apps.json y ejemplos.json",
       p: ["apps.json tiene las aplicaciones y ejemplos.json los ejemplos y los demos de plugins. Los dos están en la raíz de la rama main del repositorio runik y tienen el mismo formato. Cada app tiene id, nombre y url. Puede llevar también descripcion y, en ejemplos.json, grupo, que es el título bajo el que aparece.",
           "Al iniciar, Runik los descarga. Si no puede, usa los que van en el qrc de la APK. ejemplos.json va en el qrc desde la v1.12.29.1.",
