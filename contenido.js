@@ -5,6 +5,8 @@
 // todo, el más nuevo primero) y, si cambia cómo se usa, en la sección que corresponda.
 
 var novedades = [
+    { fecha: "2026-12-30", titulo: "Runik se maneja con el teclado y avisa si una aplicación tiene cambios",
+      texto: "En la pantalla de Runik v1.12.30.4, Tab pasa de un componente al otro, Shift+Tab vuelve y Enter elige. Escape sale del campo de texto y, si no se está escribiendo, pregunta si querés cerrar Runik. Al entrar al campo se selecciona todo el texto. Cuando la aplicación escrita no está en el equipo, el botón dice Descargar y Enter la baja sin preguntar. Cuando ya está, Runik dice si es la última versión y, si hay una nueva, cuáles son los cambios. Abajo de la pantalla se ve la versión de la pantalla de Runik." },
     { fecha: "2026-12-30", titulo: "Buscar actualizaciones de Runik, en el menú y con F5",
       texto: "El primer ítem del menú de Runik ahora está siempre y comprueba en el momento si hay una versión nueva. También se puede apretar F5 en la pantalla de Runik. Si la hay, la descarga y la instala; si no, dice que Runik está actualizado. En el modo para no videntes está en Más opciones. No hace falta instalar otra APK: alcanza con cerrar Runik y volver a abrirlo." },
     { fecha: "2026-12-30", titulo: "Runik v1.12.30.2: WhatsApp pasa a ser solo un plugin",
@@ -171,7 +173,9 @@ var basico = [
           "Podés escribir la dirección de un repositorio de GitHub, por ejemplo https://github.com/nextsigner/movete, o un código corto de la lista, por ejemplo ss para el Sistema Solar.",
           "Botón Actualizar: descarga la última versión desde GitHub y la abre. Mientras descarga se ve el progreso.",
           "Botón Cargar: abre la copia que ya está en el teléfono, sin usar internet.",
-          "Si apretás Enter en el campo de texto, Runik pregunta si querés Cargar o Actualizar."] },
+          "Si la aplicación no está en el equipo, el botón dice Descargar.",
+          "Si apretás Enter en el campo de texto y la aplicación ya está en el equipo, Runik pregunta si querés Cargar o Actualizar. Si no está, la descarga.",
+          "Con teclado: Tab pasa al componente siguiente, Shift+Tab al anterior, Enter elige, Escape sale del texto o pregunta si cerrar, y F5 busca actualizaciones de Runik."] },
     { id: "codigos", titulo: "Códigos de aplicaciones",
       p: ["En lugar de la dirección completa se puede escribir un código corto.",
           "juegos: Juegos. im1: IM1. iptv: TV del mundo. flowcam: FlowCam. ss: Sistema Solar. Movete: Movete, con M mayúscula. aristoteles: Aristóteles. hegel: Hegel. lldm: La Lechuza de Minerva.",
