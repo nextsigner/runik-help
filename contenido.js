@@ -5,6 +5,8 @@
 // todo, el más nuevo primero) y, si cambia cómo se usa, en la sección que corresponda.
 
 var novedades = [
+    { fecha: "2026-12-29", titulo: "Judo: más tomas en los videos",
+      texto: "Los videos de Judo muestran la técnica entera tres veces después de la explicación: en cámara lenta girando, otra vez lenta girando más rápido y desde arriba, y por último a velocidad normal. Antes de cada una la voz dice Volvemos a mostrar. La escena se ve un 25 por ciento más grande. Cada video dura unos dos minutos. Para tenerlo, apretar F5 en Judo o abrir judo con Actualizar. No hace falta otra APK de Runik." },
     { fecha: "2026-12-29", titulo: "F5 actualiza la aplicación, empezando por Judo",
       texto: "En Judo la tecla F5 pregunta si se quiere actualizar la aplicación. Con las flechas o Tab se elige Sí o No, y Enter confirma, también el del teclado numérico. Con Sí, Runik descarga la última versión de la aplicación que se está usando y la vuelve a abrir. De a poco se va a agregar a las demás aplicaciones: el cuadro está en Actualizacion.qml, del repositorio judo, y se puede copiar tal cual. Además, al grabar un video con Ctrl+G ahora se ve solo la escena, a pantalla completa, sin botones ni textos. Para tenerlo, abrir judo con Actualizar. No hace falta otra APK de Runik." },
     { fecha: "2026-12-29", titulo: "Judo: presentación y cierre en los videos",
