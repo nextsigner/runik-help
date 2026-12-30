@@ -5,6 +5,10 @@
 // todo, el más nuevo primero) y, si cambia cómo se usa, en la sección que corresponda.
 
 var novedades = [
+    { fecha: "2026-12-29", titulo: "Judo: escribir judo y grabar videos con Ctrl+G",
+      texto: "Judo ya está en la lista de aplicaciones: alcanza con escribir judo, en minúsculas, en la pantalla principal y tocar Actualizar. Además, con una técnica abierta y el celular en vertical, Ctrl+G graba un video en la carpeta Descargas, con el nombre de la técnica. La voz explica kuzushi, tsukuri y kake a velocidad normal, después se ve la técnica entera en cámara lenta mientras la cámara gira, y termina con un cierre. Android pide permiso para grabar la pantalla cada vez. Ctrl+G o Escape cancelan. En horizontal no graba y lo avisa. La grabación necesita la versión 1.1.0 de runik-stream-plugin, compilada. No hace falta otra APK de Runik." },
+    { fecha: "2026-12-29", titulo: "runik-stream-plugin 1.1.0: graba la pantalla en un video",
+      texto: "El plugin que transmite la pantalla ahora también la graba en un .mp4 en Descargas, con el tipo Grabacion. Lleva una voz que lee textos: el mismo sonido va al parlante y al video, sin usar el micrófono. El README del plugin explica cómo usarlo en una app." },
     { fecha: "2026-12-29", titulo: "Judo ya tiene su propio repositorio",
       texto: "La aplicación de Judo ahora está en https://github.com/nextsigner/judo. Para usarla, escribir esa dirección en Runik y tocar Actualizar. Por ahora también sigue en runik-ejemplo, donde se prueban los cambios. No hace falta otra APK de Runik." },
     { fecha: "2026-12-29", titulo: "Judo: esferas en los puntos de contacto y judogis nuevos",
@@ -259,6 +263,7 @@ var avanzado = [
           "runik-acm-plugin agrega tres tipos, de import runik.Acm: Salidas, con la lista de lo que está conectado; Reproductor, para música y sonidos; y Voz, para texto a voz. En los dos últimos, la propiedad salida elige por dónde suena y suenaPor dice por dónde salió.",
           "runik-conexion-plugin agrega dos tipos, de import runik.Conexion: Aparatos, con la lista de lo que se puede conectar por USB y Bluetooth; y Conexion, para mandar con enviarLinea y recibir con la señal linea. También permite usar las características de los aparatos BLE con suscribir, leer y escribir. El Bluetooth necesita Runik v1.12.19.0 o más nuevo.",
           "runik-stream-plugin agrega el tipo Transmision, de import runik.Stream: con servidor y clave, iniciar() transmite la pantalla en vivo y detener() termina. La propiedad oculta pone la imagen en negro. Necesita Runik v1.12.19.1 o más nuevo.",
+          "Desde la versión 1.1.0 del plugin, el tipo Grabacion graba la pantalla en Descargas: prepararVoz(textos) prepara la voz, iniciar(nombre) empieza, decir(i) dice una frase y detener() guarda el .mp4.",
           "runik-video-plugin agrega el tipo Reproductor, de import runik.Video: con la propiedad fuente abre un archivo o una dirección, y tiene pistas, subtítulos, velocidad, volumen y zoom. La propiedad subtitulo da el texto que se está mostrando.",
           "runik-vision-plugin agrega el tipo Vision, de import runik.Vision: con el videoSink de un VideoOutput, objetos da la lista de lo que se ve y describir() lo dice en palabras. La propiedad orientar avisa lo que va apareciendo con la señal decir, buscar guía hacia un objeto y vigilar avisa con la señal alarma.",
           "El import del módulo va dentro de createQmlObject, después de cargar el plugin. El plugin tiene que estar compilado con la misma versión de Qt que Runik. Más detalles en PLUGINS.md, en el repositorio runik."],
