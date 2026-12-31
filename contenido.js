@@ -5,6 +5,10 @@
 // todo, el más nuevo primero) y, si cambia cómo se usa, en la sección que corresponda.
 
 var novedades = [
+    { fecha: "2026-12-31", titulo: "Escape y F5 en todas las aplicaciones, y ventanas una al lado de la otra",
+      texto: "Desde Runik v1.12.31.1. En Runik Linux, Escape vuelve un paso atrás en cualquier aplicación y al final pregunta si cerrarla. F5 busca cambios de la aplicación en GitHub, los muestra y ofrece actualizarla sin volver a la pantalla de Runik. En Runik Linux, Otra ventana reparte el ancho de la pantalla: dos aplicaciones, mitad y mitad; tres, un tercio cada una; hasta cuatro." },
+    { fecha: "2026-12-31", titulo: "flowcam en Runik Linux: la cámara del celular flotando en la pantalla",
+      texto: "Con un celular con Android 12 o más nuevo enchufado por USB y la Depuración USB activada, flowcam muestra su cámara en una ventanita que flota sobre las demás aplicaciones y sigue ahí al salir. Se elige frontal o trasera, espejo, giro, tamaño y esquina." },
     { fecha: "2026-12-31", titulo: "Runik Linux habla en español, y audio-mix se cierra con Escape",
       texto: "Runik Linux tiene una voz en español que no necesita internet. La usan todas las aplicaciones que hablan, desde Runik v1.12.31.0. En audio-mix dice los avisos, las preguntas y los botones, y se apaga en el menú, Voz. Escape vuelve un paso atrás y al final pregunta si salir; también está Salir de audio-mix en el menú. En Runik Linux, al cerrar una aplicación se vuelve a la pantalla de Runik, sin abrir sola la última. El volumen de la PC se cambia con las teclas del teclado o en la barra." },
     { fecha: "2026-12-31", titulo: "audio-mix en Runik Linux: audios del celular por USB y envío a wsrun",

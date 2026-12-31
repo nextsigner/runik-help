@@ -109,6 +109,8 @@ Window {
     function atras() {
         if (pantalla === "seccion") { ir("lista"); return }
         if (pantalla === "lista" || pantalla === "novedades") { ir("inicio"); return }
+        // Con Escape en Runik Linux, Runik pregunta si cerrar
+        if (typeof atajos !== "undefined" && atajos.porEscape()) { Qt.quit(); return }
         if (atrasUnaVez) { volverARunik(); return }
         atrasUnaVez = true
         tAtras.restart()
