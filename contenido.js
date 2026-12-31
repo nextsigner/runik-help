@@ -5,6 +5,10 @@
 // todo, el más nuevo primero) y, si cambia cómo se usa, en la sección que corresponda.
 
 var novedades = [
+    { fecha: "2026-12-31", titulo: "Runik Linux habla en español, y audio-mix se cierra con Escape",
+      texto: "Runik Linux tiene una voz en español que no necesita internet. La usan todas las aplicaciones que hablan, desde Runik v1.12.31.0. En audio-mix dice los avisos, las preguntas y los botones, y se apaga en el menú, Voz. Escape vuelve un paso atrás y al final pregunta si salir; también está Salir de audio-mix en el menú. En Runik Linux, al cerrar una aplicación se vuelve a la pantalla de Runik, sin abrir sola la última. El volumen de la PC se cambia con las teclas del teclado o en la barra." },
+    { fecha: "2026-12-31", titulo: "audio-mix en Runik Linux: audios del celular por USB y envío a wsrun",
+      texto: "Con el celular enchufado por USB y la Depuración USB activada, Audios, Descargas del celular muestra los audios de esa carpeta para usarlos de pista o de clip. Al crear un track se puede enviar a wsrun, para escucharlo en wsrungui, o guardar en las Descargas del celular. Hace falta wsrun 1.9." },
     { fecha: "2026-12-31", titulo: "audio-mix en Runik Linux: grabar con el micrófono del celular por USB",
       texto: "En Runik Linux, audio-mix puede grabar con el micrófono de un celular enchufado por USB, para las PC sin micrófono o con la entrada rota. En el celular hay que activar la Depuración USB, y en audio-mix elegir Micrófono, Celular por USB. La pista suena en la PC y la voz entra por el celular. Usa scrcpy, y hacen falta el plugin de audio 1.15.0 y los paquetes scrcpy y android-tools en el sistema." },
     { fecha: "2026-12-30", titulo: "Zoolink actualiza solo el plugin para grabar",
