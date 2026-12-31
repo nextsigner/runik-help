@@ -5,6 +5,8 @@
 // todo, el más nuevo primero) y, si cambia cómo se usa, en la sección que corresponda.
 
 var novedades = [
+    { fecha: "2026-12-31", titulo: "audio-mix en Runik Linux: grabar con el micrófono del celular por USB",
+      texto: "En Runik Linux, audio-mix puede grabar con el micrófono de un celular enchufado por USB, para las PC sin micrófono o con la entrada rota. En el celular hay que activar la Depuración USB, y en audio-mix elegir Micrófono, Celular por USB. La pista suena en la PC y la voz entra por el celular. Usa scrcpy, y hacen falta el plugin de audio 1.15.0 y los paquetes scrcpy y android-tools en el sistema." },
     { fecha: "2026-12-30", titulo: "Zoolink actualiza solo el plugin para grabar",
       texto: "Si el plugin para grabar que hay en el equipo es viejo, Zoolink ahora lo actualiza solo al apretar Ctrl+G. Antes mostraba un aviso chico y no grababa. Si hace falta reiniciar Runik, ofrece un botón y vuelve a abrir Zoolink. Los avisos importantes se ven en letra grande, los dice la voz y quedan en la pantalla hasta que se cierran." },
     { fecha: "2026-12-30", titulo: "La pantalla de Runik muestra qué APK está instalada y cuál es la última",
